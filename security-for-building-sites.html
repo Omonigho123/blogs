@@ -1,0 +1,477 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+ <meta charset="utf-8">
+<title>Security for Building Sites: 10 Ways to Protect Your Project from Theft</title> 
+<link rel="shortcut icon" type="image/x-icon" href="/images/icons/favicon.ico">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="">
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+ <link href="admin/contentbuilder/assets/minimalist-basic/content-bootstrap.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="admin/css/animate.css" rel="stylesheet">
+<link rel="stylesheet" href="admin/css/tweaks.css" type="text/css" />
+
+<!-- Local business schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SecurityService",
+  "name": "KGFM Ltd",
+  "url": "https://kgfm.co.uk",
+  "logo": "https://kgfm.co.uk/images/new-logo.png",
+  "image": "https://kgfm.co.uk/images/new-logo.png",
+  "description": "KGFM Ltd is a London-based facilities management and security services company, providing manned guarding, CCTV monitoring, compliance services and SIA training courses nationwide.",
+  "telephone": "+442034321635",
+  "email": "info@kgfm.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 Tottenham Court Road",
+    "addressLocality": "London",
+    "postalCode": "W1T 2EW",
+    "addressCountry": "GB"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.5204,
+    "longitude": -0.1347
+  },
+"areaServed": [
+    {"@type": "City", "name": "London"},
+    {"@type": "Country", "name": "United Kingdom"}
+  ],
+  "priceRange": "££",
+  "sameAs": []
+}
+</script>
+
+</head>
+<body>
+
+<top> 
+<!-- header and navbar -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .dropdown-menu {
+            background-color: #172A60;
+            opacity: 0.8;
+     /*       border: 1px solid #dee2e6;
+            border-radius: 0.375rem; 
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); */
+            padding: 0.5rem 0;
+            margin-top: 0;
+            min-width: 10rem;
+        }
+
+        .dropdown-item, .dropdown-item:visited {
+            color: #ffffff;
+            padding: 0.375rem 1.5rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+        .dropdown-item:hover,
+        .dropdown-item:focus {
+            background-color: #e9ecef;
+            color:  #16181b; /* #F2F2F2;   */
+            text-decoration: none;
+        }
+
+        .dropdown-item:active {
+            background-color: #e9ecef;
+            color: #16181b;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link:focus {
+            color: #dee2e6 !important;
+        }
+
+        .navbar-nav .nav-link:visited {
+            color: #ffffff !important;
+        }
+
+        @keyframes fadeInDropdown {
+            from { opacity: 0; transform: translateY(-0.5rem); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .navbar-nav .dropdown:hover .dropdown-menu {
+                display: block;
+                animation: fadeInDropdown 0.2s ease-in;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse.show {
+                background-color: #172A60;   /*  rgba(23, 107, 54, 0.65); */
+                opacity: 0.8;
+                padding: 1rem;
+                border-radius: 0;
+                margin-top: 0.5rem;
+                margin-right: 7rem;
+                margin-left: -1.5rem;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav .nav-link {
+                font-weight: 700;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid fixed-top" style="background:#fff; padding:0;">
+   <!-- White top strip -->
+<div class="container my-0 py-0">
+	<div class="row align-items-center" style="margin:0; padding:0;">  <!--10px 15px;"> -->
+	    <div class="col-auto">
+	        <a href="index.php">
+	            <img class="mt-2 mb-2" src="images/new-logo.png" alt="KGFM Ltd" style="width:90px; height:90px;">
+	        </a>
+	    </div>
+	    <div class="col">
+	        <h1 style="margin:0; color:#172A60;">KGFM Ltd</h1>
+	    </div>
+	    <div class="col-auto text-right">
+	        <h2 style="margin:0; color:#3077b4;">Call Us: <b>0203 432 1635</b></h2>
+	    </div>
+	</div>
+</div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-0" id="homenav" style="background:#172A60; height:65px;">
+        <div class="container-fluid px-5">
+            <button class="navbar-toggler" type="button" 
+                    data-toggle="collapse" 
+                    data-target="#navbarNavDropdown" 
+                    aria-controls="navbarNavDropdown" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ml-auto mt-2">
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link text-uppercase">HOME&nbsp;</a>
+                    </li>
+
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown1" data-toggle="dropdown">About Us&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown1"><li><a class="dropdown-item" href="recruitment">Recruitment</a></li><li><a class="dropdown-item" href="">Control Room</a></li><li><a class="dropdown-item" href="martyns-law">Martyn's Law </a></li><li><a class="dropdown-item" href="construction-site-news">Construction Site News</a></li><li><a class="dropdown-item" href="navigating-sia-acs">Navigating SIA ACS</a></li><li><a class="dropdown-item" href="retail-security">Retail Security</a></li><li><a class="dropdown-item" href="security-guards-london">Security Guards London</a></li><li><a class="dropdown-item" href="construction-security-comparison"> Construction Security Comparison</a></li><li><a class="dropdown-item" href="modern-slavery-statement">Modern Slavery Statement</a></li><li><a class="dropdown-item" href="policy-documents">Policy Documents</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown3" data-toggle="dropdown">Services&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown3"><li><a class="dropdown-item" href="close-protection">Close Protection</a></li><li><a class="dropdown-item" href="store-detectives">Store Detectives</a></li><li><a class="dropdown-item" href="workforce-management">Workforce Management</a></li><li><a class="dropdown-item" href="retail-security-guards">Retail Security Guards</a></li><li><a class="dropdown-item" href="corporate-security">Corporate Security</a></li><li><a class="dropdown-item" href="cctv-monitoring">CCTV Monitoring</a></li><li><a class="dropdown-item" href="door-supervisors">Door Supervisors</a></li><li><a class="dropdown-item" href="concierge">Concierge</a></li><li><a class="dropdown-item" href="mobile-patrol-service">Mobile Patrol Service</a></li><li><a class="dropdown-item" href="event-security">Event Security</a></li><li><a class="dropdown-item" href="static-guards">Static Guards</a></li><li><a class="dropdown-item" href="guard-dogs-service">Guard Dogs Service</a></li><li><a class="dropdown-item" href="keyholding-service">Keyholding Service</a></li><li><a class="dropdown-item" href="support-services">Support Services</a></li></ul></li>                    <li class="nav-item">
+                        <a href="https://siasecuritytraining.uk" class="nav-link text-uppercase">COURSES&nbsp;</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact" class="nav-link text-uppercase">CONTACT US&nbsp;</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Mobile tap handler - only on touch/non-hover devices
+if (window.matchMedia('(hover: none)').matches) {
+    document.querySelectorAll('.navbar-nav .dropdown > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var menu = this.nextElementSibling;
+            if (!menu.classList.contains('show')) {
+                e.preventDefault();
+                document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                    m.classList.remove('show');
+                });
+                menu.classList.add('show');
+            }
+        });
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                m.classList.remove('show');
+            });
+        }
+    });
+}
+</script>
+</body>
+</html></top> 
+
+<!-- page selector -->
+<style>
+body{overflow-x:hidden;}
+#sidebar a{white-space:normal !important;font-size:13px;line-height:1.35;}
+.edit img{max-width:100%;height:auto;}
+.edit table{width:100%;}
+.edit h2,.edit h3{margin-top:1.8rem;}
+.hero-banner{width:100%;max-height:520px;object-fit:cover;display:block;margin-top:100px;}
+.card-grid a{display:block;padding:18px 0;border-bottom:1px solid #e6e6e6;color:#172a60;text-decoration:none;}
+.card-grid a:hover{color:#3077b4;}
+.card-grid h3{margin:0 0 6px;font-size:19px;}
+.card-grid p{margin:0;color:#555;font-size:14px;line-height:1.5;}
+</style><img class="hero-banner" src="https://cdn.marblism.com/d9n8FdZ3egL.webp" alt="Security for Building Sites: 10 Ways to Protect Your Project from Theft"><div class="container mt-5"><div class="row"><div class="col-md-12"><h1 class="center">Security for Building Sites: 10 Ways to Protect Your Project from Theft</h1></div></div>
+<div class="row"><div class="col-md-9" style="padding-right:0;"><div class="row clearfix"><div class="col-md-12"><div class="edit">
+<p>Building sites are prime targets for theft, vandalism and unauthorised access. Expensive plant machinery, copper cable, fuel, tools and building materials can be left on-site overnight, often behind temporary fencing and away from public view. When a project is unoccupied, even a short security breach can create significant financial and operational consequences.</p>
+<p>The cost is not limited to replacing stolen equipment. Theft can cause project delays, missed deadlines, increased insurance premiums, contractor disruption and reputational damage. Vandalism can also affect partially completed structures, temporary services and critical safety systems.</p>
+<p>Recent insurer and industry reports commonly place UK construction theft losses at around <strong>£800 million a year</strong>, with newer analyses suggesting the wider impact may now exceed £1 billion. These figures vary by methodology, but the message is clear: building site security must be treated as a core project requirement.</p>
+<p>For a wider comparison of construction protection options, read KGFM’s guide to <a href="https://kgfm.co.uk/construction-security-comparison">manned guarding versus CCTV for construction sites</a>.</p>
+<h2 id="why-building-sites-are-vulnerable">WHY BUILDING SITES ARE VULNERABLE</h2>
+<p>Construction and building sites present several attractive opportunities for criminals:</p>
+<ul>
+<li>High-value excavators, telehandlers, generators and compressors.</li>
+<li>Portable power tools stored in vans, offices and containers.</li>
+<li>Copper, cabling, fuel and other valuable materials.</li>
+<li>Multiple contractors and delivery vehicles requiring access.</li>
+<li>Temporary or incomplete perimeter protection.</li>
+<li>Limited lighting and blind spots around the site boundary.</li>
+<li>Long periods without staff presence, particularly overnight and at weekends.</li>
+</ul>
+<p>Theft can also be organised and targeted. Criminals may observe a site before acting, identify valuable assets and exploit predictable guard routines or poorly controlled entrances. A padlock and basic warning sign are not enough for a high-value project.</p>
+<p>Effective security for building sites requires several layers working together.</p>
+<figure>
+<img src="https://cdn.marblism.com/STXEm44eW4J.webp" alt="Large UK construction site at dusk with perimeter fencing and plant machinery" />
+<figcaption aria-hidden="true">Large UK construction site at dusk with perimeter fencing and plant machinery</figcaption>
+</figure>
+<h2 id="ways-to-protect-your-building-site">10 WAYS TO PROTECT YOUR BUILDING SITE</h2>
+<h3 id="install-robust-perimeter-security-and-fencing">1. INSTALL ROBUST PERIMETER SECURITY AND FENCING</h3>
+<p>Your perimeter is the first physical line of defence. Temporary fencing should be continuous, stable and difficult to climb or move. Pay particular attention to rear boundaries, adjoining land, service routes and areas where fencing meets buildings.</p>
+<p>Use secure gates with heavy-duty locks, restricted access points and clear security signage. Where appropriate, consider anti-climb fencing, solid hoarding and barriers capable of preventing vehicles from driving directly onto the site.</p>
+<p>The perimeter should be checked regularly. A damaged panel, unsecured gate or gap beneath fencing can quickly become an invitation to trespassers.</p>
+<h3 id="use-monitored-cctv-not-cameras-alone">2. USE MONITORED CCTV, NOT CAMERAS ALONE</h3>
+<p>CCTV is most effective when it is correctly positioned, actively monitored and linked to a defined response procedure. Cameras should cover:</p>
+<ul>
+<li>Main entrances and exit gates.</li>
+<li>Plant and equipment compounds.</li>
+<li>Tool stores and material storage areas.</li>
+<li>Perimeter blind spots.</li>
+<li>Temporary offices and welfare facilities.</li>
+<li>Areas containing copper, fuel or high-value stock.</li>
+</ul>
+<p>Modern systems can provide motion detection, night vision, remote viewing and audio challenge facilities. However, recorded footage alone may only prove that a crime has taken place. <strong>Monitored CCTV can support intervention while an incident is still developing.</strong></p>
+<p>KGFM provides <a href="https://kgfm.co.uk/cctv-monitoring">CCTV installation and remote monitoring</a>, with trained operators reviewing alerts and supporting an appropriate response.</p>
+<h3 id="deploy-sia-trained-manned-guarding">3. DEPLOY SIA-TRAINED MANNED GUARDING</h3>
+<p>A visible, professionally trained security officer remains one of the strongest deterrents available. A guard can challenge unauthorised individuals, manage access, patrol vulnerable areas and respond immediately to suspicious activity.</p>
+<p>Manned guarding is particularly valuable during:</p>
+<ul>
+<li>Groundworks and high-risk construction phases.</li>
+<li>Equipment deliveries and site handovers.</li>
+<li>Out-of-hours periods.</li>
+<li>Project shutdowns and bank holidays.</li>
+<li>Fit-out stages involving high-value materials.</li>
+<li>Sites with a history of theft or vandalism.</li>
+</ul>
+<p>KGFM security guards are professionally trained to <strong>SIA Standards at our own Training Centre</strong>. Our <a href="https://kgfm.co.uk/static-guards">uniformed security guards</a> can provide gatehouse duties, access control, recorded patrols, incident reporting and general site protection.</p>
+<p>A camera can record an intruder. A trained guard can prevent the intrusion from becoming a theft.</p>
+<h3 id="add-mobile-security-patrols-and-guard-dogs-where-appropriate">4. ADD MOBILE SECURITY PATROLS AND GUARD DOGS WHERE APPROPRIATE</h3>
+<p>Mobile patrols provide a practical solution for smaller sites, dispersed projects and locations that do not require a permanent guard at all times. Patrol officers can conduct lock-up checks, perimeter inspections, spot checks and alarm response visits.</p>
+<p>Patrols should not be entirely predictable. Varying routes and timings makes it harder for criminals to identify gaps in coverage. KGFM’s <a href="https://kgfm.co.uk/mobile-patrol-service">mobile patrol service</a> can be tailored around the site’s risk profile and operational requirements.</p>
+<p>For larger sites, restricted areas or locations with limited lines of sight, professionally managed <a href="https://kgfm.co.uk/guard-dogs-service">guard dog services</a> may provide an additional deterrent alongside trained handlers and other security measures.</p>
+<h3 id="control-access-to-the-site">5. CONTROL ACCESS TO THE SITE</h3>
+<p>Every project manager should be able to answer a basic question: <strong>Who is currently on-site?</strong></p>
+<p>Effective access control should include:</p>
+<ul>
+<li>A single, controlled entrance wherever practical.</li>
+<li>Visitor and contractor sign-in and sign-out.</li>
+<li>Identity and authorisation checks.</li>
+<li>Delivery verification and vehicle records.</li>
+<li>Temporary passes or identification badges.</li>
+<li>Key and access-card control.</li>
+<li>Clear procedures for out-of-hours entry.</li>
+</ul>
+<p>Security officers can manage the entrance, verify delivery details and identify unauthorised vehicles. These controls reduce the risk of both external intrusion and internal theft.</p>
+<h3 id="schedule-regular-site-visits-and-inspections">6. SCHEDULE REGULAR SITE VISITS AND INSPECTIONS</h3>
+<p>Security conditions change as a project develops. New structures create new blind spots. Temporary fencing is moved. Plant is relocated. Materials arrive. Access routes change.</p>
+<p>Regular site inspections identify weaknesses before they become incidents. Checks should cover:</p>
+<ul>
+<li>Fence lines and gates.</li>
+<li>Locks, containers and storage areas.</li>
+<li>Lighting and CCTV coverage.</li>
+<li>Alarm systems and communication equipment.</li>
+<li>Plant and tool locations.</li>
+<li>Signs of trespass, damage or tampering.</li>
+<li>Compliance with agreed lock-up procedures.</li>
+</ul>
+<p>KGFM provides <a href="https://kgfm.co.uk/construction-site-news">site visits and inspections</a> as part of a responsive security approach. Reports should record findings, actions required and any recurring concerns.</p>
+<h3 id="mark-register-and-track-high-value-assets">7. MARK, REGISTER AND TRACK HIGH-VALUE ASSETS</h3>
+<p>Asset marking makes equipment more difficult to sell and easier to identify if recovered. Maintain a detailed register containing:</p>
+<ul>
+<li>Photographs.</li>
+<li>Serial numbers.</li>
+<li>Make and model.</li>
+<li>Purchase value.</li>
+<li>Current location.</li>
+<li>GPS or telematics details.</li>
+<li>Named owner or responsible contractor.</li>
+</ul>
+<p>Use permanent identification, forensic marking and visible warning labels where suitable. Consider GPS tracking for high-value plant, including geofencing and alerts when machinery moves outside an approved area.</p>
+<p>Tools should be stored in locked containers or secure tool cribs. Avoid leaving valuable equipment in vehicles overnight unless the vehicle and storage arrangements are properly protected.</p>
+<h3 id="improve-lighting-and-visibility">8. IMPROVE LIGHTING AND VISIBILITY</h3>
+<p>Poor lighting gives intruders concealment and makes patrols, CCTV and access control less effective. Use well-positioned security lighting around:</p>
+<ul>
+<li>Gates and vehicle entrances.</li>
+<li>Fence lines.</li>
+<li>Plant compounds.</li>
+<li>Material stores.</li>
+<li>Temporary offices.</li>
+<li>Loading and delivery areas.</li>
+</ul>
+<p>Motion-activated lighting can draw attention to movement while reducing unnecessary energy use. Lighting must be positioned carefully so it does not create glare or blind spots for guards and cameras.</p>
+<p>Visible CCTV and security signage should also make it clear that the site is protected and monitored.</p>
+<h3 id="create-a-clear-alarm-and-response-procedure">9. CREATE A CLEAR ALARM AND RESPONSE PROCEDURE</h3>
+<p>An alarm is only useful if someone knows what happens next. Your security plan should define:</p>
+<ol type="1">
+<li>Who receives the alarm notification.</li>
+<li>How the alarm is verified.</li>
+<li>Which guard, mobile unit or keyholder attends.</li>
+<li>When the police or emergency services are contacted.</li>
+<li>How the site is secured after an incident.</li>
+<li>Who is responsible for reporting and follow-up.</li>
+</ol>
+<p>Intrusion alarms can be installed on site offices, containers, gates and restricted areas. When integrated with monitored CCTV and mobile patrols, an alarm can trigger a proportionate response rather than simply generating an unverified alert.</p>
+<h3 id="implement-a-tailor-made-security-plan">10. IMPLEMENT A TAILOR-MADE SECURITY PLAN</h3>
+<p>There is no universal security package for building sites. A city-centre development, remote housing project, industrial redevelopment and major infrastructure site will all have different risks.</p>
+<p>A tailored plan should consider:</p>
+<ul>
+<li>Site location and surrounding crime levels.</li>
+<li>Project value and construction phase.</li>
+<li>Plant, tools and materials held on-site.</li>
+<li>Perimeter condition and access points.</li>
+<li>Working hours and periods of vacancy.</li>
+<li>CCTV and lighting requirements.</li>
+<li>Number of guards or patrol visits required.</li>
+<li>Alarm response arrangements.</li>
+<li>Contractor and visitor procedures.</li>
+<li>Incident reporting and management review.</li>
+</ul>
+<p>At KGFM, projects are <strong>tailor-made to client requirements</strong>, with <strong>personal supervision</strong> throughout delivery. We combine manned guarding, monitored CCTV, mobile units, guard dogs, site visits and inspections to create a proportionate solution.</p>
+<figure>
+<img src="https://cdn.marblism.com/kMT67tK8x-3.webp" alt="Professional security guard monitoring construction site activity" />
+<figcaption aria-hidden="true">Professional security guard monitoring construction site activity</figcaption>
+</figure>
+<h2 id="why-choose-kgfm-for-security-for-building-sites">WHY CHOOSE KGFM FOR SECURITY FOR BUILDING SITES?</h2>
+<p>KGFM is a nationwide security and facilities management provider supporting construction, commercial and industrial clients across the UK.</p>
+<p>Our approach is based on four clear principles:</p>
+<ul>
+<li><strong>PROFESSIONALLY TRAINED GUARDS:</strong> Our officers are trained to SIA Standards at our own Training Centre.</li>
+<li><strong>TAILOR-MADE PROJECTS:</strong> Security is designed around your site, assets and operational requirements.</li>
+<li><strong>PERSONAL SUPERVISION:</strong> We maintain direct oversight to support consistent service delivery.</li>
+<li><strong>LAYERED PROTECTION:</strong> People, technology, physical security and procedures work together.</li>
+</ul>
+<p>Our guiding principle is simple: <strong>Protecting your progress.</strong></p>
+<p>Professional security is not an unnecessary cost. Preventing one major theft, vandalism incident or project delay can protect your budget, programme and reputation.</p>
+<h2 id="request-your-free-building-site-security-audit">REQUEST YOUR FREE BUILDING SITE SECURITY AUDIT</h2>
+<p>Do not wait until equipment has been stolen or your project has been disrupted. KGFM can provide a <strong>free building site security audit and no-obligation assessment</strong> to identify vulnerabilities and recommend practical improvements.</p>
+<p>Whether you need a single SIA-trained guard, mobile patrols, monitored CCTV, guard dogs, site inspections or a complete security package, we can help.</p>
+<p><strong>CONTACT KGFM LTD TODAY</strong></p>
+<p><strong>Telephone:</strong> 0203 4321635<br />
+<strong>Email:</strong> <a href="mailto:info@kgfm.co.uk">info@kgfm.co.uk</a><br />
+<strong>Address:</strong> 60 Tottenham Court Road, Fitzrovia, London W1T 2EW<br />
+<strong>Website:</strong> <a href="https://kgfm.co.uk/">https://kgfm.co.uk/</a></p>
+<p><strong>KGFM LTD : NATIONWIDE SECURITY SERVICES, PERSONALLY SUPERVISED.</strong></p>
+</div></div></div></div>
+<div class="col-md-3" id="sidebar"><div class="list-group" style="padding-left:50px;"><p class="mt-0 mb-0" style="color:#172a60;font-weight:bold;padding:.5rem 1rem;border-bottom:1px solid #ccc;">More Articles</p><a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="monitored-cctv-vs-recording-camera.html">Why Monitored CCTV Beats a Recording Camera Alone: A Guide f</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="retail-security-guards-new-law.html">Retail Security Guards: How to Protect Your Staff and Store </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="dark-nights-mobile-patrols-guard-dogs.html">Dark Nights, Empty Sites: Why Mobile Security Patrols and Gu</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="door-supervisors-vs-security-guards.html">Door Supervisors vs SIA Security Guards: Who Belongs on Your</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="security-company-ai-software.html">The Control Room Behind the Guards: AI Software That Runs a </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="security-for-building-sites.html">Security for Building Sites: 10 Ways to Protect Your Project</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="hybrid-retail-security-guards-cctv.html">Why Hybrid Security Is the New Gold Standard for Retail: Man</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-venue-compliance-2027.html">Martyn&#x27;s Law Matters: Why Your Venue Can&#x27;t Afford to Wait Un</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="construction-site-security-mistakes.html">7 Mistakes You’re Making with Construction Site Security (an</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-deadline-action-plan.html">12 Months to Go: Your Martyn&#x27;s Law Deadline Action Plan</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="industrial-site-security-field-story.html">After Dark on an Industrial Site: A Field Story from KGFM&#x27;s </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="sia-licence-changes-2027.html">SIA Licence Changes 2027: What the New First Aid and English</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-planning-tools.html">The SIA&#x27;s Martyn&#x27;s Law Planning Tools Are Here: What Your Ve</a></div></div></div></div>
+<!-- Bottom spacer -->
+<div class="container" style="height:100px;"></div>
+<!-- Footer bar -->
+	<!-- Footer bar -->
+	<div class="container-fluid text-center" style="margin-bottom:-50px;  background-color:#172A60;">
+		<div class="container" id="footlinks">
+			<div class="row" style="min-height: 200px; margin-top:20px; height:auto; padding-bottom:50px; color:#fff;  ">
+			<div class="col-md-4 text-left" style="padding-left:15px;">
+						<h3 style="color:#fff; margin-top:50px; margin-bottom:0; line-height:normal;">KGFM Ltd</h3>
+						<p class="text-left" style="line-height:normal;">Company number (UK) 16127887<br>
+								60 Tottenham Court Road,<br>
+								London W1T 2EW<br>
+								Tel: 0203 432 1635 </p>
+								<p>Email: <a style="color:#fff;" href="mailto:info@kgfm.co.uk">info@kgfm.co.uk</a></p>
+						<br />	
+				<p class="small" style="line-height:normal;">Website designed and built by <a href="https://interfacewebsites.uk" target="_blank" style="color:#fff;">Interface Websites</a><br>
+				Content &copy; KGFM Ltd</p> 
+			</div>
+			<div class="col-md-4">
+				<img src="images/new-logo-white.png" alt="KGFM Ltd logo" style="width:320px; height:auto;" />
+			</div>
+			<div class="col-md-4" style="padding-top:50px;">
+				<ul class="text-left" style="margin-left: 25%;">
+					<li><a href="recruitment" target="_self" style="color:#fff;">About Us</a></li>
+				<!--	<li><a href="index.php?id=117&parent=1" target="_self" style="color:#fff;">Accreditations</a></li>-->
+					<li><a href="https://siasecuritytraining.uk" target="_self" style="color:#fff;">Courses</a></li>
+					<li><a href="close-protection" target="_self" style="color:#fff;">Services</a></li>
+					<li><a href="contact" target="_self" style="color:#fff;">Contact</a></li>
+				</ul>
+			</div>
+			</div>  <!-- / row -->
+		</div> <!-- / container -->
+</
+
+<!-- smooth scrolls to any div with id="#bookmark" -->
+<script type="text/javascript">
+$(document).ready(function(){
+	$('a[href^="#bottom"]').on('click',function (e) {
+	    e.preventDefault();
+
+	    var target = this.hash;
+	    var $target = $(target);
+
+	    $('html, body').stop().animate({
+	        'scrollTop': $target.offset().top
+	    }, 1900, 'swing', function () {
+	        window.location.hash = target;
+	    });
+	});
+});
+</script>
+<!-- Bootstrap 4 Scripts -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+<!-- Pull-out menu Javascript
+<script src="admin/js/jquery-1.5-min.js" type="text/javascript"></script>
+<script src="admin/js/mega-pull-out-menu-1.0.js" type="text/javascript"></script>
+<script type="text/javascript" src="admin/js/mega-pull-out-menu-1.0.min.js"></script> 
+<script type="text/javascript">
+$(function() { 
+$('#quote_old').pullOut({
+  position: 'right',
+  top: '300px',
+  showOn: 'click',
+  slideSpeed: 'normal',
+  scrollWithContent: false,
+  button: 'images/sprites/quote3.png',
+  buttonSize: 64,
+  buttonTitle: 'Click to open/close',
+  color: 'blue'
+});
+});   
+</script> -->
+
+</body>
+</html>	 

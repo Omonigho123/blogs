@@ -1,0 +1,516 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+ <meta charset="utf-8">
+<title>The Control Room Behind the Guards: AI Software That Runs a Security Company&#x27;s Workforce</title> 
+<link rel="shortcut icon" type="image/x-icon" href="/images/icons/favicon.ico">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="">
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+ <link href="admin/contentbuilder/assets/minimalist-basic/content-bootstrap.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="admin/css/animate.css" rel="stylesheet">
+<link rel="stylesheet" href="admin/css/tweaks.css" type="text/css" />
+
+<!-- Local business schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SecurityService",
+  "name": "KGFM Ltd",
+  "url": "https://kgfm.co.uk",
+  "logo": "https://kgfm.co.uk/images/new-logo.png",
+  "image": "https://kgfm.co.uk/images/new-logo.png",
+  "description": "KGFM Ltd is a London-based facilities management and security services company, providing manned guarding, CCTV monitoring, compliance services and SIA training courses nationwide.",
+  "telephone": "+442034321635",
+  "email": "info@kgfm.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 Tottenham Court Road",
+    "addressLocality": "London",
+    "postalCode": "W1T 2EW",
+    "addressCountry": "GB"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.5204,
+    "longitude": -0.1347
+  },
+"areaServed": [
+    {"@type": "City", "name": "London"},
+    {"@type": "Country", "name": "United Kingdom"}
+  ],
+  "priceRange": "££",
+  "sameAs": []
+}
+</script>
+
+</head>
+<body>
+
+<top> 
+<!-- header and navbar -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .dropdown-menu {
+            background-color: #172A60;
+            opacity: 0.8;
+     /*       border: 1px solid #dee2e6;
+            border-radius: 0.375rem; 
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); */
+            padding: 0.5rem 0;
+            margin-top: 0;
+            min-width: 10rem;
+        }
+
+        .dropdown-item, .dropdown-item:visited {
+            color: #ffffff;
+            padding: 0.375rem 1.5rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+        .dropdown-item:hover,
+        .dropdown-item:focus {
+            background-color: #e9ecef;
+            color:  #16181b; /* #F2F2F2;   */
+            text-decoration: none;
+        }
+
+        .dropdown-item:active {
+            background-color: #e9ecef;
+            color: #16181b;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link:focus {
+            color: #dee2e6 !important;
+        }
+
+        .navbar-nav .nav-link:visited {
+            color: #ffffff !important;
+        }
+
+        @keyframes fadeInDropdown {
+            from { opacity: 0; transform: translateY(-0.5rem); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .navbar-nav .dropdown:hover .dropdown-menu {
+                display: block;
+                animation: fadeInDropdown 0.2s ease-in;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse.show {
+                background-color: #172A60;   /*  rgba(23, 107, 54, 0.65); */
+                opacity: 0.8;
+                padding: 1rem;
+                border-radius: 0;
+                margin-top: 0.5rem;
+                margin-right: 7rem;
+                margin-left: -1.5rem;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav .nav-link {
+                font-weight: 700;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid fixed-top" style="background:#fff; padding:0;">
+   <!-- White top strip -->
+<div class="container my-0 py-0">
+	<div class="row align-items-center" style="margin:0; padding:0;">  <!--10px 15px;"> -->
+	    <div class="col-auto">
+	        <a href="index.php">
+	            <img class="mt-2 mb-2" src="images/new-logo.png" alt="KGFM Ltd" style="width:90px; height:90px;">
+	        </a>
+	    </div>
+	    <div class="col">
+	        <h1 style="margin:0; color:#172A60;">KGFM Ltd</h1>
+	    </div>
+	    <div class="col-auto text-right">
+	        <h2 style="margin:0; color:#3077b4;">Call Us: <b>0203 432 1635</b></h2>
+	    </div>
+	</div>
+</div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-0" id="homenav" style="background:#172A60; height:65px;">
+        <div class="container-fluid px-5">
+            <button class="navbar-toggler" type="button" 
+                    data-toggle="collapse" 
+                    data-target="#navbarNavDropdown" 
+                    aria-controls="navbarNavDropdown" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ml-auto mt-2">
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link text-uppercase">HOME&nbsp;</a>
+                    </li>
+
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown1" data-toggle="dropdown">About Us&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown1"><li><a class="dropdown-item" href="recruitment">Recruitment</a></li><li><a class="dropdown-item" href="">Control Room</a></li><li><a class="dropdown-item" href="martyns-law">Martyn's Law </a></li><li><a class="dropdown-item" href="construction-site-news">Construction Site News</a></li><li><a class="dropdown-item" href="navigating-sia-acs">Navigating SIA ACS</a></li><li><a class="dropdown-item" href="retail-security">Retail Security</a></li><li><a class="dropdown-item" href="security-guards-london">Security Guards London</a></li><li><a class="dropdown-item" href="construction-security-comparison"> Construction Security Comparison</a></li><li><a class="dropdown-item" href="modern-slavery-statement">Modern Slavery Statement</a></li><li><a class="dropdown-item" href="policy-documents">Policy Documents</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown3" data-toggle="dropdown">Services&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown3"><li><a class="dropdown-item" href="close-protection">Close Protection</a></li><li><a class="dropdown-item" href="store-detectives">Store Detectives</a></li><li><a class="dropdown-item" href="workforce-management">Workforce Management</a></li><li><a class="dropdown-item" href="retail-security-guards">Retail Security Guards</a></li><li><a class="dropdown-item" href="corporate-security">Corporate Security</a></li><li><a class="dropdown-item" href="cctv-monitoring">CCTV Monitoring</a></li><li><a class="dropdown-item" href="door-supervisors">Door Supervisors</a></li><li><a class="dropdown-item" href="concierge">Concierge</a></li><li><a class="dropdown-item" href="mobile-patrol-service">Mobile Patrol Service</a></li><li><a class="dropdown-item" href="event-security">Event Security</a></li><li><a class="dropdown-item" href="static-guards">Static Guards</a></li><li><a class="dropdown-item" href="guard-dogs-service">Guard Dogs Service</a></li><li><a class="dropdown-item" href="keyholding-service">Keyholding Service</a></li><li><a class="dropdown-item" href="support-services">Support Services</a></li></ul></li>                    <li class="nav-item">
+                        <a href="https://siasecuritytraining.uk" class="nav-link text-uppercase">COURSES&nbsp;</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact" class="nav-link text-uppercase">CONTACT US&nbsp;</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Mobile tap handler - only on touch/non-hover devices
+if (window.matchMedia('(hover: none)').matches) {
+    document.querySelectorAll('.navbar-nav .dropdown > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var menu = this.nextElementSibling;
+            if (!menu.classList.contains('show')) {
+                e.preventDefault();
+                document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                    m.classList.remove('show');
+                });
+                menu.classList.add('show');
+            }
+        });
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                m.classList.remove('show');
+            });
+        }
+    });
+}
+</script>
+</body>
+</html></top> 
+
+<!-- page selector -->
+<style>
+body{overflow-x:hidden;}
+#sidebar a{white-space:normal !important;font-size:13px;line-height:1.35;}
+.edit img{max-width:100%;height:auto;}
+.edit table{width:100%;}
+.edit h2,.edit h3{margin-top:1.8rem;}
+.hero-banner{width:100%;max-height:520px;object-fit:cover;display:block;margin-top:100px;}
+.card-grid a{display:block;padding:18px 0;border-bottom:1px solid #e6e6e6;color:#172a60;text-decoration:none;}
+.card-grid a:hover{color:#3077b4;}
+.card-grid h3{margin:0 0 6px;font-size:19px;}
+.card-grid p{margin:0;color:#555;font-size:14px;line-height:1.5;}
+</style><img class="hero-banner" src="https://cdn.marblism.com/WgPEZAq7UI5.webp" alt="The Control Room Behind the Guards: AI Software That Runs a Security Company&#x27;s Workforce"><div class="container mt-5"><div class="row"><div class="col-md-12"><h1 class="center">The Control Room Behind the Guards: AI Software That Runs a Security Company&#x27;s Workforce</h1></div></div>
+<div class="row"><div class="col-md-9" style="padding-right:0;"><div class="row clearfix"><div class="col-md-12"><div class="edit">
+<p>Running a security company is not only about supplying professional guards. It is about controlling the administration behind every shift, every site and every client commitment.</p>
+<p>A missed book-on call can lead to a complaint, an uncovered post or a breach of contract. An expired SIA licence can create a serious compliance and reputational risk. Poorly reconciled hours can delay payroll and leave invoices disputed. Incomplete recruitment records can weaken a tender submission before the operational team has even been assessed.</p>
+<p><strong>The control room is where these risks are managed.</strong></p>
+<p>KGFM has developed an AI workforce platform to manage the operational workload behind manned guarding and facilities management. We use the platform in our own control room operation. It reflects the practical requirements of running security contracts across multiple sites, rather than the assumptions of a generic HR system.</p>
+<p>The platform is now available to other UK security companies and FM firms.</p>
+<h2 id="the-administration-behind-security-operations">THE ADMINISTRATION BEHIND SECURITY OPERATIONS</h2>
+<p>Security operators know the pattern. A contract grows, the number of sites increases and the business begins relying on spreadsheets, messaging groups, shared calendars and manual reminders.</p>
+<p>That approach may work for a small operation. It becomes increasingly difficult to control as the workforce expands.</p>
+<p>The recurring problems are familiar:</p>
+<ul>
+<li>Building rotas across multiple sites and recurring cover patterns.<br />
+</li>
+<li>Checking that guards are available, licensed and not booked during approved leave.<br />
+</li>
+<li>Confirming that employees have arrived and started their shifts.<br />
+</li>
+<li>Escalating missed book-on calls quickly.<br />
+</li>
+<li>Tracking SIA and DBS expiry dates.<br />
+</li>
+<li>Completing BS7858 recruitment screening.<br />
+</li>
+<li>Reconciling hours before payroll.<br />
+</li>
+<li>Producing accurate, itemised invoices.<br />
+</li>
+<li>Keeping clients informed about shifts, invoices and contract status.<br />
+</li>
+<li>Recording incidents and ensuring the control room reviews them.</li>
+</ul>
+<p>These are not isolated administrative tasks. They are connected operational controls. A weak process in one area creates pressure elsewhere.</p>
+<p><strong>KGFM’s platform connects them in one workforce system.</strong></p>
+<figure>
+<img src="https://cdn.marblism.com/-TisPFf2mm4.webp" alt="Security operations manager reviewing a multi-site guard rota" />
+<figcaption aria-hidden="true">Security operations manager reviewing a multi-site guard rota</figcaption>
+</figure>
+<h2 id="roster-manager-automate-the-rota-without-losing-control">ROSTER MANAGER: AUTOMATE THE ROTA WITHOUT LOSING CONTROL</h2>
+<p>Creating a security rota is more than placing names against shifts. A reliable rota must account for:</p>
+<ul>
+<li>Site requirements and contract obligations.<br />
+</li>
+<li>Recurring cover patterns.<br />
+</li>
+<li>Guard availability.<br />
+</li>
+<li>Approved leave.<br />
+</li>
+<li>Fatigue and excessive working patterns.<br />
+</li>
+<li>The appropriate workforce for each assignment.</li>
+</ul>
+<p><strong>Roster Manager</strong> uses your sites, contracts and recurring cover patterns to auto-generate the rota. It checks fatigue and leave conflicts automatically before cover is allocated.</p>
+<p>This gives operations managers a stronger starting point and reduces the manual checking required each week. It also helps identify issues before they become uncovered shifts, last-minute calls or avoidable overtime.</p>
+<p>The system is designed for the realities of security scheduling. Sites do not all operate the same way. Some require static guarding, some require mobile patrols and others need cover across nights, weekends and public holidays.</p>
+<p>Your rota should reflect the contract. It should not force your operation into a generic workforce template.</p>
+<p><a href="https://kgfm-ai-production.up.railway.app/packages/roster_manager">Explore Roster Manager</a></p>
+<h2 id="call-manager-missed-calls-are-a-commercial-risk">CALL MANAGER: MISSED CALLS ARE A COMMERCIAL RISK</h2>
+<p>Book-on and book-off procedures are essential control room functions. They provide a clear record of attendance and help confirm that a contracted post is operational.</p>
+<p>When a guard does not call in, the issue is not simply administrative. It can mean:</p>
+<ul>
+<li>A client site is not covered.<br />
+</li>
+<li>A contract requirement has been missed.<br />
+</li>
+<li>The client contacts your team before you know there is a problem.<br />
+</li>
+<li>Hours cannot be verified accurately.<br />
+</li>
+<li>The control room has to begin a rushed manual escalation.<br />
+</li>
+<li>Confidence in the contract is damaged.</li>
+</ul>
+<p><strong>Call Manager</strong> provides live book on/off monitoring with a traffic-light status. It also supports GPS-verified check-in, giving the control room a stronger view of attendance at the relevant site.</p>
+<p>When a missed call is detected, the system can escalate through:</p>
+<ul>
+<li>Voice calls.<br />
+</li>
+<li>SMS.<br />
+</li>
+<li>WhatsApp.<br />
+</li>
+<li>Email.</li>
+</ul>
+<p>The purpose is straightforward: identify the missed call quickly and give the operation a structured opportunity to resolve it.</p>
+<p>For a security company, this is a direct commercial protection measure. Faster escalation can reduce client complaints, support contract compliance and help recover operational control before a missed check-in becomes a wider incident.</p>
+<figure>
+<img src="https://cdn.marblism.com/Ti7PCwZUU7D.webp" alt="Control room operator monitoring live attendance and check-in status" />
+<figcaption aria-hidden="true">Control room operator monitoring live attendance and check-in status</figcaption>
+</figure>
+<p><a href="https://kgfm-ai-production.up.railway.app/packages/call_manager">Explore Call Manager</a></p>
+<h2 id="client-portal-give-clients-current-information">CLIENT PORTAL: GIVE CLIENTS CURRENT INFORMATION</h2>
+<p>Clients want visibility. They want to know whether shifts have been covered, whether invoices are current and whether the contract is being managed properly.</p>
+<p>Operations teams should not have to answer the same status questions repeatedly by email.</p>
+<p><strong>Client Portal</strong> gives each client a dedicated login for access to:</p>
+<ul>
+<li>Invoices.<br />
+</li>
+<li>Shift information.<br />
+</li>
+<li>Contract status.</li>
+</ul>
+<p>The information remains current within the system. This creates a more professional client experience and reduces unnecessary administration for the control room.</p>
+<p>For security contractors competing for new work, client visibility is also a useful differentiator. A well-managed portal can support a stronger service proposition alongside professionally trained guards, personal supervision and clear operational reporting.</p>
+<p><a href="https://kgfm-ai-production.up.railway.app/packages/client_portal">Explore Client Portal</a></p>
+<h2 id="licence-and-compliance-tracking-built-into-the-operation">LICENCE AND COMPLIANCE TRACKING BUILT INTO THE OPERATION</h2>
+<p>An expired SIA or DBS record is not a reminder to deal with later. It can affect whether an employee should be deployed and can create serious questions for the contractor responsible for the site.</p>
+<p>Manual expiry tracking is vulnerable to missed dates, outdated spreadsheets and unclear ownership.</p>
+<p>The platform monitors SIA and DBS expiry dates automatically. Reminders are sent before anything lapses, helping operations and compliance teams act in advance.</p>
+<p>This supports a more controlled process for:</p>
+<ul>
+<li>SIA licence monitoring.<br />
+</li>
+<li>DBS expiry monitoring.<br />
+</li>
+<li>Reminder management.<br />
+</li>
+<li>Internal compliance oversight.<br />
+</li>
+<li>Deployment decisions.</li>
+</ul>
+<p>The system does not remove the responsibility of the security company to maintain proper checks. It helps make those checks visible, timely and easier to manage.</p>
+<p>For companies working towards or maintaining SIA ACS standards, structured records and consistent procedures are particularly important. KGFM also provides <a href="https://kgfm.co.uk/navigating-sia-acs">guidance for companies navigating SIA ACS requirements</a>.</p>
+<h2 id="bs7858-screening-from-application-to-hire">BS7858 SCREENING FROM APPLICATION TO HIRE</h2>
+<p>BS7858 screening is a fundamental part of security recruitment. It is also a common area of administrative pressure.</p>
+<p>The platform includes a built-in screening process covering:</p>
+<ul>
+<li>Five-year checkable history.<br />
+</li>
+<li>References.<br />
+</li>
+<li>Right to work.<br />
+</li>
+<li>Convictions declaration.</li>
+</ul>
+<p>These records are managed from application through to hire. That gives the recruitment and operations teams a clearer view of progress and outstanding information.</p>
+<p>This matters commercially. BS7858 screening is not simply a recruitment preference. It is often expected as part of a tender, audit or client assurance process. If a contractor cannot explain how personnel are screened and recorded, confidence can be affected before the contract begins.</p>
+<p>The system supports a consistent process while allowing the security company to retain control of its recruitment decisions.</p>
+<p>You can also review KGFM’s wider <a href="https://kgfm.co.uk/recruitment">recruitment services</a> for professionally trained security personnel.</p>
+<figure>
+<img src="https://cdn.marblism.com/LS4jQzcSesq.webp" alt="Compliance and finance professional reviewing employee records and operational reports" />
+<figcaption aria-hidden="true">Compliance and finance professional reviewing employee records and operational reports</figcaption>
+</figure>
+<h2 id="payroll-invoicing-and-incident-reporting">PAYROLL, INVOICING AND INCIDENT REPORTING</h2>
+<p>The platform also manages the operational information that sits behind finance and client administration.</p>
+<h3 id="payroll-export"><strong>PAYROLL EXPORT</strong></h3>
+<p>Hours are collated per employee and per period, ready to import into a separate payroll package. This reduces the need to gather information manually from multiple rota sheets, messages and attendance records.</p>
+<h3 id="itemised-invoicing"><strong>ITEMISED INVOICING</strong></h3>
+<p>Invoices can include per-site and per-employee billing lines. They are VAT-inclusive and can be exported to CSV for accounting software.</p>
+<p>This supports clearer reconciliation between the service delivered, the hours recorded and the amount invoiced.</p>
+<h3 id="incident-reporting"><strong>INCIDENT REPORTING</strong></h3>
+<p>Security staff can log incidents from their phone. The control room can then review the report and take the appropriate next action.</p>
+<p>This provides a more structured route from an incident at site to management review. It also helps ensure important information is not lost in informal messaging channels.</p>
+<h3 id="leave-and-holiday-booking"><strong>LEAVE AND HOLIDAY BOOKING</strong></h3>
+<p>Approved leave is checked automatically before anyone is rostered on. This helps prevent avoidable conflicts between holiday approval and operational cover.</p>
+<h2 id="buy-one-package-or-run-the-complete-platform">BUY ONE PACKAGE OR RUN THE COMPLETE PLATFORM</h2>
+<p>The platform is modular. You can buy the part that addresses your immediate operational problem or use all three packages together.</p>
+<ul>
+<li><strong>Roster Manager</strong>: £1,260 per year, including VAT.<br />
+</li>
+<li><strong>Call Manager</strong>: £1,260 per year, including VAT.<br />
+</li>
+<li><strong>Client Portal</strong>: £1,260 per year, including VAT.</li>
+</ul>
+<p>The underlying licence and compliance tracking, invoicing, payroll export, BS7858 screening, incident reporting and leave management functions are included across the packages. They are not sold separately.</p>
+<p>For companies that need a complete control room system, the combined bundle brings the operational functions together.</p>
+<p>Use code <strong>KGFM20</strong> to receive <strong>20% off your first year on any package</strong>, individually or combined.</p>
+<p><a href="https://kgfm-ai-production.up.railway.app/packages/bundle">Compare the packages and view the bundle</a></p>
+<h2 id="built-by-a-working-security-company">BUILT BY A WORKING SECURITY COMPANY</h2>
+<p>The platform was created from the operational side of the industry.</p>
+<p>KGFM understands that security control rooms manage more than shifts. They manage client expectations, compliance obligations, payroll information, attendance evidence, incident reports and the consequences of small failures.</p>
+<p>That is why the platform focuses on practical control:</p>
+<ul>
+<li>Automate repetitive administration.<br />
+</li>
+<li>Highlight exceptions quickly.<br />
+</li>
+<li>Keep compliance information current.<br />
+</li>
+<li>Give clients better visibility.<br />
+</li>
+<li>Support accurate payroll and billing.<br />
+</li>
+<li>Create a stronger record of operational activity.</li>
+</ul>
+<p><strong>Better control room administration supports better security delivery.</strong></p>
+<h2 id="book-a-free-demo">BOOK A FREE DEMO</h2>
+<p>You can explore the demo account before making a decision. No card is required.</p>
+<p><a href="https://kgfm-ai-production.up.railway.app/demo-login">Try the free demo account</a></p>
+<p>If you would prefer to discuss your operation, contact KGFM directly:</p>
+<p><strong>KGFM LIMITED</strong><br />
+<strong>60 Tottenham Court Road, Fitzrovia, London W1T 2EW</strong><br />
+<strong>Telephone: 0203 4321635</strong><br />
+<strong>Email:</strong> <a href="mailto:info@kgfm.co.uk"><strong>info@kgfm.co.uk</strong></a><br />
+<strong>Website:</strong> <a href="https://kgfm.co.uk">kgfm.co.uk</a></p>
+<p>The control room behind the guards should be organised, responsive and accountable.</p>
+<p><strong>Run the workforce properly. Protect the contract.</strong></p>
+</div></div></div></div>
+<div class="col-md-3" id="sidebar"><div class="list-group" style="padding-left:50px;"><p class="mt-0 mb-0" style="color:#172a60;font-weight:bold;padding:.5rem 1rem;border-bottom:1px solid #ccc;">More Articles</p><a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="monitored-cctv-vs-recording-camera.html">Why Monitored CCTV Beats a Recording Camera Alone: A Guide f</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="retail-security-guards-new-law.html">Retail Security Guards: How to Protect Your Staff and Store </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="dark-nights-mobile-patrols-guard-dogs.html">Dark Nights, Empty Sites: Why Mobile Security Patrols and Gu</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="door-supervisors-vs-security-guards.html">Door Supervisors vs SIA Security Guards: Who Belongs on Your</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="security-company-ai-software.html">The Control Room Behind the Guards: AI Software That Runs a </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="security-for-building-sites.html">Security for Building Sites: 10 Ways to Protect Your Project</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="hybrid-retail-security-guards-cctv.html">Why Hybrid Security Is the New Gold Standard for Retail: Man</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-venue-compliance-2027.html">Martyn&#x27;s Law Matters: Why Your Venue Can&#x27;t Afford to Wait Un</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="construction-site-security-mistakes.html">7 Mistakes You’re Making with Construction Site Security (an</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-deadline-action-plan.html">12 Months to Go: Your Martyn&#x27;s Law Deadline Action Plan</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="industrial-site-security-field-story.html">After Dark on an Industrial Site: A Field Story from KGFM&#x27;s </a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="sia-licence-changes-2027.html">SIA Licence Changes 2027: What the New First Aid and English</a>
+<a class="list-group-item" style="border-right:0; border-left:0; text-align:right;" href="martyns-law-planning-tools.html">The SIA&#x27;s Martyn&#x27;s Law Planning Tools Are Here: What Your Ve</a></div></div></div></div>
+<!-- Bottom spacer -->
+<div class="container" style="height:100px;"></div>
+<!-- Footer bar -->
+	<!-- Footer bar -->
+	<div class="container-fluid text-center" style="margin-bottom:-50px;  background-color:#172A60;">
+		<div class="container" id="footlinks">
+			<div class="row" style="min-height: 200px; margin-top:20px; height:auto; padding-bottom:50px; color:#fff;  ">
+			<div class="col-md-4 text-left" style="padding-left:15px;">
+						<h3 style="color:#fff; margin-top:50px; margin-bottom:0; line-height:normal;">KGFM Ltd</h3>
+						<p class="text-left" style="line-height:normal;">Company number (UK) 16127887<br>
+								60 Tottenham Court Road,<br>
+								London W1T 2EW<br>
+								Tel: 0203 432 1635 </p>
+								<p>Email: <a style="color:#fff;" href="mailto:info@kgfm.co.uk">info@kgfm.co.uk</a></p>
+						<br />	
+				<p class="small" style="line-height:normal;">Website designed and built by <a href="https://interfacewebsites.uk" target="_blank" style="color:#fff;">Interface Websites</a><br>
+				Content &copy; KGFM Ltd</p> 
+			</div>
+			<div class="col-md-4">
+				<img src="images/new-logo-white.png" alt="KGFM Ltd logo" style="width:320px; height:auto;" />
+			</div>
+			<div class="col-md-4" style="padding-top:50px;">
+				<ul class="text-left" style="margin-left: 25%;">
+					<li><a href="recruitment" target="_self" style="color:#fff;">About Us</a></li>
+				<!--	<li><a href="index.php?id=117&parent=1" target="_self" style="color:#fff;">Accreditations</a></li>-->
+					<li><a href="https://siasecuritytraining.uk" target="_self" style="color:#fff;">Courses</a></li>
+					<li><a href="close-protection" target="_self" style="color:#fff;">Services</a></li>
+					<li><a href="contact" target="_self" style="color:#fff;">Contact</a></li>
+				</ul>
+			</div>
+			</div>  <!-- / row -->
+		</div> <!-- / container -->
+</
+
+<!-- smooth scrolls to any div with id="#bookmark" -->
+<script type="text/javascript">
+$(document).ready(function(){
+	$('a[href^="#bottom"]').on('click',function (e) {
+	    e.preventDefault();
+
+	    var target = this.hash;
+	    var $target = $(target);
+
+	    $('html, body').stop().animate({
+	        'scrollTop': $target.offset().top
+	    }, 1900, 'swing', function () {
+	        window.location.hash = target;
+	    });
+	});
+});
+</script>
+<!-- Bootstrap 4 Scripts -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+<!-- Pull-out menu Javascript
+<script src="admin/js/jquery-1.5-min.js" type="text/javascript"></script>
+<script src="admin/js/mega-pull-out-menu-1.0.js" type="text/javascript"></script>
+<script type="text/javascript" src="admin/js/mega-pull-out-menu-1.0.min.js"></script> 
+<script type="text/javascript">
+$(function() { 
+$('#quote_old').pullOut({
+  position: 'right',
+  top: '300px',
+  showOn: 'click',
+  slideSpeed: 'normal',
+  scrollWithContent: false,
+  button: 'images/sprites/quote3.png',
+  buttonSize: 64,
+  buttonTitle: 'Click to open/close',
+  color: 'blue'
+});
+});   
+</script> -->
+
+</body>
+</html>	 
