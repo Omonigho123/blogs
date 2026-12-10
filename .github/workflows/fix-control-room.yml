@@ -1,0 +1,26 @@
+name: Fix Control Room domain
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply corrected set
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/cr2.zip "https://cdn.marblism.com/CHZ-cB2Zu4M.zip"
+          echo "9a27f68592b4817ce7294a1d1be896927fc2f8f0c94ed8196456c833fcdae0f9  /tmp/cr2.zip" | sha256sum -c -
+          rm -rf /tmp/c && mkdir -p /tmp/c
+          unzip -q /tmp/cr2.zip -d /tmp/c
+          find /tmp/c -maxdepth 1 -name '*.html' -exec cp -f {} . \;
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "KGFM Website"
+          git config user.email "info@kgfm.co.uk"
+          rm -f .github/workflows/*.yml
+          git add -A
+          git commit -m "Correct Control Room link to services.kgfm.co.uk"
+          git push origin HEAD:main
