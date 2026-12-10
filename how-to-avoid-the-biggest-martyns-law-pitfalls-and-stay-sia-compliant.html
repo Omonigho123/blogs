@@ -1,0 +1,392 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+ <meta charset="utf-8">
+<title>How to Avoid the Biggest Martyn’s Law Pitfalls (and Stay SIA Compliant</title> 
+<link rel="shortcut icon" type="image/x-icon" href="/images/icons/favicon.ico">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Let’s be honest: security legislation can sometimes feel like a maze. Just when you think you’ve got your head around health and safety or SIA licensing,.">
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+ <link href="admin/contentbuilder/assets/minimalist-basic/content-bootstrap.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="admin/css/animate.css" rel="stylesheet">
+<link rel="stylesheet" href="admin/css/tweaks.css" type="text/css" />
+
+<!-- Local business schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SecurityService",
+  "name": "KGFM Ltd",
+  "url": "https://kgfm.co.uk",
+  "logo": "https://kgfm.co.uk/images/new-logo.png",
+  "image": "https://kgfm.co.uk/images/new-logo.png",
+  "description": "KGFM Ltd is a London-based facilities management and security services company, providing manned guarding, CCTV monitoring, compliance services and SIA training courses nationwide.",
+  "telephone": "+442034321635",
+  "email": "info@kgfm.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 Tottenham Court Road",
+    "addressLocality": "London",
+    "postalCode": "W1T 2EW",
+    "addressCountry": "GB"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.5204,
+    "longitude": -0.1347
+  },
+"areaServed": [
+    {"@type": "City", "name": "London"},
+    {"@type": "Country", "name": "United Kingdom"}
+  ],
+  "priceRange": "££",
+  "sameAs": []
+}
+</script>
+
+</head>
+<body>
+
+<top> 
+<!-- header and navbar -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .dropdown-menu {
+            background-color: #172A60;
+            opacity: 0.8;
+     /*       border: 1px solid #dee2e6;
+            border-radius: 0.375rem; 
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); */
+            padding: 0.5rem 0;
+            margin-top: 0;
+            min-width: 10rem;
+        }
+
+        .dropdown-item, .dropdown-item:visited {
+            color: #ffffff;
+            padding: 0.375rem 1.5rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+        .dropdown-item:hover,
+        .dropdown-item:focus {
+            background-color: #e9ecef;
+            color:  #16181b; /* #F2F2F2;   */
+            text-decoration: none;
+        }
+
+        .dropdown-item:active {
+            background-color: #e9ecef;
+            color: #16181b;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link:focus {
+            color: #dee2e6 !important;
+        }
+
+        .navbar-nav .nav-link:visited {
+            color: #ffffff !important;
+        }
+
+        @keyframes fadeInDropdown {
+            from { opacity: 0; transform: translateY(-0.5rem); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .navbar-nav .dropdown:hover .dropdown-menu {
+                display: block;
+                animation: fadeInDropdown 0.2s ease-in;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse.show {
+                background-color: #172A60;   /*  rgba(23, 107, 54, 0.65); */
+                opacity: 0.8;
+                padding: 1rem;
+                border-radius: 0;
+                margin-top: 0.5rem;
+                margin-right: 7rem;
+                margin-left: -1.5rem;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav .nav-link {
+                font-weight: 700;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid fixed-top" style="background:#fff; padding:0;">
+   <!-- White top strip -->
+<div class="container my-0 py-0">
+	<div class="row align-items-center" style="margin:0; padding:0;">  <!--10px 15px;"> -->
+	    <div class="col-auto">
+	        <a href="index.php">
+	            <img class="mt-2 mb-2" src="https://kgfm.co.uk/images/new-logo.png" alt="KGFM Ltd" style="width:90px; height:90px;">
+	        </a>
+	    </div>
+	    <div class="col">
+	        <div style="margin:0; color:#172A60; font-weight:700; font-size:1.6rem;">KGFM Ltd</div>
+	    </div>
+	    <div class="col-auto text-right">
+	        <h2 style="margin:0; color:#3077b4;">Call Us: <b>0203 432 1635</b></h2>
+	    </div>
+	</div>
+</div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-0" id="homenav" style="background:#172A60; height:65px;">
+        <div class="container-fluid px-5">
+            <button class="navbar-toggler" type="button" 
+                    data-toggle="collapse" 
+                    data-target="#navbarNavDropdown" 
+                    aria-controls="navbarNavDropdown" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ml-auto mt-2">
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link text-uppercase">HOME&nbsp;</a>
+                    </li>
+
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown1" data-toggle="dropdown">About Us&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown1"><li><a class="dropdown-item" href="recruitment">Recruitment</a></li><li><a class="dropdown-item" href="">Control Room</a></li><li><a class="dropdown-item" href="martyns-law">Martyn's Law </a></li><li><a class="dropdown-item" href="construction-site-news">Construction Site News</a></li><li><a class="dropdown-item" href="navigating-sia-acs">Navigating SIA ACS</a></li><li><a class="dropdown-item" href="retail-security">Retail Security</a></li><li><a class="dropdown-item" href="security-guards-london">Security Guards London</a></li><li><a class="dropdown-item" href="construction-security-comparison"> Construction Security Comparison</a></li><li><a class="dropdown-item" href="modern-slavery-statement">Modern Slavery Statement</a></li><li><a class="dropdown-item" href="policy-documents">Policy Documents</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown3" data-toggle="dropdown">Services&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown3"><li><a class="dropdown-item" href="close-protection">Close Protection</a></li><li><a class="dropdown-item" href="store-detectives">Store Detectives</a></li><li><a class="dropdown-item" href="workforce-management">Workforce Management</a></li><li><a class="dropdown-item" href="retail-security-guards">Retail Security Guards</a></li><li><a class="dropdown-item" href="corporate-security">Corporate Security</a></li><li><a class="dropdown-item" href="cctv-monitoring">CCTV Monitoring</a></li><li><a class="dropdown-item" href="door-supervisors">Door Supervisors</a></li><li><a class="dropdown-item" href="concierge">Concierge</a></li><li><a class="dropdown-item" href="mobile-patrol-service">Mobile Patrol Service</a></li><li><a class="dropdown-item" href="event-security">Event Security</a></li><li><a class="dropdown-item" href="static-guards">Static Guards</a></li><li><a class="dropdown-item" href="guard-dogs-service">Guard Dogs Service</a></li><li><a class="dropdown-item" href="keyholding-service">Keyholding Service</a></li><li><a class="dropdown-item" href="support-services">Support Services</a></li></ul></li>                    <li class="nav-item">
+                        <a href="https://siasecuritytraining.uk" class="nav-link text-uppercase">COURSES&nbsp;</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact" class="nav-link text-uppercase">CONTACT US&nbsp;</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Mobile tap handler - only on touch/non-hover devices
+if (window.matchMedia('(hover: none)').matches) {
+    document.querySelectorAll('.navbar-nav .dropdown > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var menu = this.nextElementSibling;
+            if (!menu.classList.contains('show')) {
+                e.preventDefault();
+                document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                    m.classList.remove('show');
+                });
+                menu.classList.add('show');
+            }
+        });
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                m.classList.remove('show');
+            });
+        }
+    });
+}
+</script>
+</body>
+</html></top> 
+
+<!-- page selector -->
+<style>
+body{overflow-x:hidden;}
+#sidebar a{white-space:normal !important;font-size:13px;line-height:1.35;}
+.edit img{max-width:100%;height:auto;}
+.edit table{width:100%;}
+.edit h2,.edit h3{margin-top:1.8rem;}
+.hero-banner{width:100%;max-height:520px;object-fit:cover;display:block;margin-top:100px;}
+.card-grid a{display:block;padding:18px 0;border-bottom:1px solid #e6e6e6;color:#172a60;text-decoration:none;}
+.card-grid a:hover{color:#3077b4;}
+.card-grid h3{margin:0 0 6px;font-size:19px;}
+.card-grid p{margin:0;color:#555;font-size:14px;line-height:1.5;}
+</style><img class="hero-banner" src="https://cdn.marblism.com/srQHYCuN20R.webp" alt="How to Avoid the Biggest Martyn’s Law Pitfalls (and Stay SIA Compliant)"><div class="container mt-5"><div class="row"><div class="col-md-12"><h1 class="center">How to Avoid the Biggest Martyn’s Law Pitfalls (and Stay SIA Compliant)</h1><p class="center" style="color:#888;font-size:13px;">2026-03-31</p></div></div>
+<div class="row"><div class="col-md-9" style="padding-right:0;"><div class="row clearfix"><div class="col-md-12"><div class="edit">
+<p>Let’s be honest: security legislation can sometimes feel like a maze. Just when you think you’ve got your head around health and safety or SIA licensing, something new lands on your desk. Right now, that “something new” is Martyn’s Law (formally known as the Terrorism Protection of Premises Bill).</p>
+<p>If you’re running a venue, a retail space, or managing a large site, you’ve probably heard the chatter. But there’s a big difference between hearing about a law and being ready for it. At KGFM Ltd, we’ve been working on the front lines of security for years, and we’re seeing a lot of business owners falling into the same traps.</p>
+<p>The goal of Martyn’s Law is simple: to make sure people are better protected from terrorist attacks in public spaces. But the compliance side? That can get messy if you aren’t prepared. Here is how to avoid the biggest pitfalls and ensure your business stays on the right side of the SIA.</p>
+<h2 id="pitfall-1-underestimating-your-tier">Pitfall #1: Underestimating Your Tier</h2>
+<p>One of the most common mistakes we see is businesses miscalculating which “tier” they fall into. Martyn’s Law isn’t a one-size-fits-all piece of legislation. It’s split into two categories based on your venue’s capacity:</p>
+<ol type="1">
+<li><strong>The Standard Tier:</strong> Premises with a capacity of 200 to 799 people.</li>
+<li><strong>The Enhanced Tier:</strong> Premises with a capacity of 800 or more people.</li>
+</ol>
+<p>The pitfall here is thinking that if you only <em>usually</em> have 150 people in, you’re exempt. The law is based on your <strong>expected occupancy</strong>. If your venue <em>could</em> hold 250 people for a special event, you are officially in the Standard Tier.</p>
+<p>For those in the Enhanced Tier, the requirements are much more rigorous. You’ll need a full risk assessment and a detailed security plan. If you’re unsure where you stand, checking out our guide on <a href="https://kgfm.co.uk/martyns-law">Martyn’s Law</a> is a great place to start.</p>
+<figure>
+<img src="https://cdn.marblism.com/6D4hWohUdBN.webp" alt="Large London event hall interior showing capacity for Martyn’s Law tier compliance." />
+<figcaption aria-hidden="true">Large London event hall interior showing capacity for Martyn’s Law tier compliance.</figcaption>
+</figure>
+<h2 id="pitfall-2-the-paperwork-only-approach">Pitfall #2: The “Paperwork Only” Approach</h2>
+<p>Documentation is vital: don’t get me wrong. You have to document your public protection procedures and provide them to the Security Industry Authority (SIA). But a major pitfall is thinking that a folder full of papers in the manager’s office equals compliance.</p>
+<p>Martyn’s Law is about <strong>readiness</strong>. It’s about what your staff actually do when something goes wrong. If your team hasn’t been trained on how to lock down a building or identify a suspicious package, that paperwork won’t save lives: and it won’t satisfy the regulators either.</p>
+<p>At KGFM, we don’t believe in “off-the-shelf” security. We provide <strong>tailor-made projects</strong> because every building is different. What works for a high-street shop won’t work for a stadium. You need procedures that your staff can actually follow in a high-stress situation.</p>
+<h2 id="pitfall-3-relying-on-unqualified-staff">Pitfall #3: Relying on Unqualified Staff</h2>
+<p>This is where the crossover with SIA compliance becomes critical. Under Martyn’s Law, staff training is a core requirement. However, some businesses try to save costs by using untrained volunteers or general staff for security roles.</p>
+<p>Here’s the reality: if you are performing “licensable activities” (like guarding a door or patrolling a site to prevent crime), those individuals <strong>must</strong> be SIA licensed. Failing to use licensed <a href="https://kgfm.co.uk/security-guards-london">security guards</a> or <a href="https://kgfm.co.uk/door-supervisors">door supervisors</a> doesn’t just leave you vulnerable to attack; it leaves you open to massive fines and legal action from the SIA.</p>
+<p>We take this so seriously that we have our own <strong>SIA standard training centre</strong>. We don’t just hire people and hope for the best; we train them ourselves to ensure they meet the highest possible standards. Whether you need <a href="https://kgfm.co.uk/static-guards">static guards</a> or <a href="https://kgfm.co.uk/mobile-patrol-service">mobile patrol services</a>, you need to know they are qualified to handle the specific threats Martyn’s Law is designed to mitigate.</p>
+<figure>
+<img src="https://cdn.marblism.com/1CG86vf4-5A.webp" alt="SIA licensed security officer in uniform providing professional venue security services." />
+<figcaption aria-hidden="true">SIA licensed security officer in uniform providing professional venue security services.</figcaption>
+</figure>
+<h2 id="pitfall-4-ignoring-the-reasonably-practicable-standard">Pitfall #4: Ignoring the “Reasonably Practicable” Standard</h2>
+<p>The legislation frequently uses the term “reasonably practicable.” This is a bit of a double-edged sword. It means you aren’t expected to turn your local cafe into a fortress, but it also means you can’t just do nothing.</p>
+<p>A big pitfall is either over-spending on tech you don’t need or doing the bare minimum and hoping for the best. Avoiding this requires a balanced risk assessment. You need to look at: * The nature of your premises. * The type of activities taking place. * The resources available to you.</p>
+<p>This is where <strong>personal supervision</strong> comes in. At KGFM, our management team takes a hands-on approach. We don’t just send you a guard and an invoice. We supervise the project to ensure the security measures are actually working and are proportionate to your risk.</p>
+<h2 id="pitfall-5-failing-to-update-your-risk-assessment">Pitfall #5: Failing to Update Your Risk Assessment</h2>
+<p>Martyn’s Law isn’t a “set it and forget it” task. Your risk profile changes. Maybe you’ve started opening later, or perhaps you’ve added a new outdoor seating area.</p>
+<p>If your security plan doesn’t reflect the current reality of your business, it’s worthless. Regular reviews are essential. If you’re managing a site that’s constantly evolving: like a building project: you need to stay on top of <a href="https://kgfm.co.uk/construction-site-news">construction site news</a> and update your protocols accordingly.</p>
+<figure>
+<img src="https://cdn.marblism.com/kaRYwt9d5-g.webp" alt="Security manager conducting a site risk assessment for evolving construction site security." />
+<figcaption aria-hidden="true">Security manager conducting a site risk assessment for evolving construction site security.</figcaption>
+</figure>
+<h2 id="how-to-stay-sia-compliant-while-prepping-for-martyns-law">How to Stay SIA Compliant While Prepping for Martyn’s Law</h2>
+<p>The SIA is the body responsible for overseeing the new requirements. Staying compliant means more than just having a license; it’s about maintaining standards. Here’s a quick checklist to keep you on track:</p>
+<ul>
+<li><strong>Verify Licenses:</strong> Ensure all security personnel have valid SIA licenses. Check out our advice on <a href="https://kgfm.co.uk/navigating-sia-acs">navigating SIA ACS</a> for more info on quality standards.</li>
+<li><strong>Document Training:</strong> Keep a clear log of who has been trained, when, and what was covered (e.g., the “Run, Hide, Tell” protocol).</li>
+<li><strong>Physical Security Measures:</strong> Ensure your <a href="https://kgfm.co.uk/cctv-monitoring">CCTV monitoring</a> is operational and that cameras are positioned to cover vulnerable entry points.</li>
+<li><strong>Clear Communication:</strong> Ensure there is a clear way for staff to communicate an emergency to everyone on-site instantly.</li>
+</ul>
+<h2 id="why-the-personal-touch-matters">Why the Personal Touch Matters</h2>
+<p>I’ve seen too many businesses get treated like a number by big national security firms. They get a generic plan, a guard who doesn’t know the site layout, and zero support when things get complicated.</p>
+<p>At KGFM Ltd, we do things differently. We focus on <strong>tailor-made projects</strong>. We know that a retail outlet in London has different needs than a corporate office. Whether you need <a href="https://kgfm.co.uk/retail-security-guards">retail security guards</a> or <a href="https://kgfm.co.uk/corporate-security">corporate security</a> for your HQ, we provide the <strong>personal supervision</strong> needed to make sure Martyn’s Law compliance is built into your daily operations, not just added as an afterthought.</p>
+<h2 id="lets-get-your-business-ready">Let’s Get Your Business Ready</h2>
+<p>Martyn’s Law is coming, and while it might seem daunting, it’s actually a great opportunity to tighten up your operations and keep your customers safe. Don’t wait for an inspection to find out you’ve fallen into one of these pitfalls.</p>
+<p>Whether you need a full-scale security overhaul or just some expert advice on your current setup, we’re here to help. Our team can walk you through everything from <a href="https://kgfm.co.uk/close-protection">close protection</a> to <a href="https://kgfm.co.uk/event-security">event security</a> and beyond.</p>
+<p><strong>KGFM Ltd – Premier Choice for Security and Facilities Management.</strong></p>
+<p><strong>CONTACT US TODAY:</strong> <strong>Tel:</strong> 0203 4321635 <strong>Email:</strong> info@kgfm.co.uk <strong>Address:</strong> 60 Tottenham Court Road, Fitzrovia, London W1T 2EW</p>
+<p><em>Note: We are constantly updating our procedures to reflect the latest Home Office guidance. For the most up-to-date information on how we can support your Martyn’s Law transition, get in touch with Evans and the team.</em></p>
+</div></div></div></div>
+<div class="col-md-3" id="sidebar"><div class="list-group" style="padding-left:50px;"><p class="mt-0 mb-0" style="color:#172a60;font-weight:bold;padding:.5rem 1rem;border-bottom:1px solid #ccc;">More Articles</p><a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-planning-tools.html">The SIA&#x27;s Martyn&#x27;s Law Planning Tools Are Here: What Your Ve</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-licence-changes-2027.html">SIA Licence Changes 2027: What the New First Aid and English</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="monitored-cctv-vs-recording-camera.html">Why Monitored CCTV Beats a Recording Camera Alone: A Guide f</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="retail-security-guards-new-law.html">Retail Security Guards: How to Protect Your Staff and Store </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="dark-nights-mobile-patrols-guard-dogs.html">Dark Nights, Empty Sites: Why Mobile Security Patrols and Gu</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="door-supervisors-vs-security-guards.html">Door Supervisors vs SIA Security Guards: Who Belongs on Your</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="security-company-ai-software.html">The Control Room Behind the Guards: AI Software That Runs a </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="security-for-building-sites.html">Security for Building Sites: 10 Ways to Protect Your Project</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="why-hybrid-security-is-the-new-gold-standard-for-retail-manned-guardin.html">Why Hybrid Security Is the New Gold Standard for Retail: Man</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-venue-compliance-2027.html">Martyn&#x27;s Law Matters: Why Your Venue Can&#x27;t Afford to Wait Un</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="7-mistakes-youre-making-with-construction-site-security-and-how-to-fix.html">7 Mistakes You’re Making with Construction Site Security (an</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="after-dark-on-an-industrial-site-a-field-story-from-kgfm-s-sia-trained.html">After Dark on an Industrial Site: A Field Story from KGFM&#x27;s </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-deadline-action-plan.html">12 Months to Go: Your Martyn&#x27;s Law Deadline Action Plan</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-inspection-secrets-revealed-what-experts-don-t-want-you-to-know-ab.html">SIA Inspection Secrets Revealed: What Experts Don&#x27;t Want You</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="manned-guarding-vs-cctv-which-is-better-for-your-enhanced-tier-venue.html">Manned Guarding Vs CCTV: Which Is Better For Your Enhanced T</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="your-quick-start-guide-to-counting-capacity-do-this-first-for-martyns.html">Your Quick-Start Guide to Counting Capacity: Do This First f</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="how-to-create-your-standard-tier-public-protection-procedures-in-5-min.html">How to Create Your Standard Tier Public Protection Procedure</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="10-reasons-your-construction-site-security-isn-t-working-and-how-to-fi.html">10 Reasons Your Construction Site Security Isn&#x27;t Working (An</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-2027-why-waiting-and-seeing-is-a-risky-business-move.html">Martyn’s Law 2027: Why &quot;Waiting and Seeing&quot; Is a Risky Busin</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="is-your-construction-site-actually-secure-or-just-guarded.html">Is Your Construction Site Actually Secure, or Just &quot;Guarded&quot;</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-acs-secrets-what-most-security-companies-won-t-tell-you-about-thei.html">SIA ACS Secrets: What Most Security Companies Won&#x27;t Tell You</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="the-shoplifting-epidemic-why-cheap-security-is-costing-your-retail-sto.html">The Shoplifting Epidemic: Why Cheap Security Is Costing Your</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="the-kgfm-way-why-having-our-own-training-centre-changes-everything-for.html">The KGFM Way: Why Having Our Own Training Centre Changes Eve</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-standard-tier-the-minimalist-guide-to-staying-compliant-wi.html">Martyn’s Law Standard Tier: The Minimalist Guide to Staying </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="kgfm-newsletter-are-you-ready-for-martyns-law.html">KGFM Newsletter: Are You Ready for Martyn’s Law?</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="your-quick-start-guide-to-martyns-law-do-this-first.html">Your Quick-Start Guide to Martyn’s Law: Do This First</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="planning-an-event-for-800-people-here-are-7-things-you-should-know-abo.html">Planning an Event for 800+ People? Here Are 7 Things You Sho</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-acs-secrets-revealed-what-experts-dont-want-you-to-know-about-gain-2.html">SIA ACS Secrets Revealed: What Experts Don’t Want You to Kno</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="guard-dogs-vs-mobile-patrols-which-is-best-for-your-remote-constructio.html">Guard Dogs Vs Mobile Patrols: Which Is Best for Your Remote </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="how-to-avoid-the-biggest-martyns-law-pitfalls-and-stay-sia-compliant.html">How to Avoid the Biggest Martyn’s Law Pitfalls (and Stay SIA</a></div></div></div></div>
+<!-- Bottom spacer -->
+<div class="container" style="height:100px;"></div>
+<!-- Footer bar -->
+	<!-- Footer bar -->
+	<div class="container-fluid text-center" style="margin-bottom:-50px;  background-color:#172A60;">
+		<div class="container" id="footlinks">
+			<div class="row" style="min-height: 200px; margin-top:20px; height:auto; padding-bottom:50px; color:#fff;  ">
+			<div class="col-md-4 text-left" style="padding-left:15px;">
+						<h3 style="color:#fff; margin-top:50px; margin-bottom:0; line-height:normal;">KGFM Ltd</h3>
+						<p class="text-left" style="line-height:normal;">Company number (UK) 16127887<br>
+								60 Tottenham Court Road,<br>
+								London W1T 2EW<br>
+								Tel: 0203 432 1635 </p>
+								<p>Email: <a style="color:#fff;" href="mailto:info@kgfm.co.uk">info@kgfm.co.uk</a></p>
+						<br />	
+				<p class="small" style="line-height:normal;">Website designed and built by <a href="https://interfacewebsites.uk" target="_blank" style="color:#fff;">Interface Websites</a><br>
+				Content &copy; KGFM Ltd</p> 
+			</div>
+			<div class="col-md-4">
+				<img src="https://kgfm.co.uk/images/new-logo-white.png" alt="KGFM Ltd logo" style="width:320px; height:auto;" />
+			</div>
+			<div class="col-md-4" style="padding-top:50px;">
+				<ul class="text-left" style="margin-left: 25%;">
+					<li><a href="recruitment" target="_self" style="color:#fff;">About Us</a></li>
+				<!--	<li><a href="index.php?id=117&parent=1" target="_self" style="color:#fff;">Accreditations</a></li>-->
+					<li><a href="https://siasecuritytraining.uk" target="_self" style="color:#fff;">Courses</a></li>
+					<li><a href="close-protection" target="_self" style="color:#fff;">Services</a></li>
+					<li><a href="contact" target="_self" style="color:#fff;">Contact</a></li>
+				</ul>
+			</div>
+			</div>  <!-- / row -->
+		</div> <!-- / container -->
+</
+
+<!-- smooth scrolls to any div with id="#bookmark" -->
+<script type="text/javascript">
+$(document).ready(function(){
+	$('a[href^="#bottom"]').on('click',function (e) {
+	    e.preventDefault();
+
+	    var target = this.hash;
+	    var $target = $(target);
+
+	    $('html, body').stop().animate({
+	        'scrollTop': $target.offset().top
+	    }, 1900, 'swing', function () {
+	        window.location.hash = target;
+	    });
+	});
+});
+</script>
+<!-- Bootstrap 4 Scripts -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+<!-- Pull-out menu Javascript
+<script src="admin/js/jquery-1.5-min.js" type="text/javascript"></script>
+<script src="admin/js/mega-pull-out-menu-1.0.js" type="text/javascript"></script>
+<script type="text/javascript" src="admin/js/mega-pull-out-menu-1.0.min.js"></script> 
+<script type="text/javascript">
+$(function() { 
+$('#quote_old').pullOut({
+  position: 'right',
+  top: '300px',
+  showOn: 'click',
+  slideSpeed: 'normal',
+  scrollWithContent: false,
+  button: 'images/sprites/quote3.png',
+  buttonSize: 64,
+  buttonTitle: 'Click to open/close',
+  color: 'blue'
+});
+});   
+</script> -->
+
+</body>
+</html>	 

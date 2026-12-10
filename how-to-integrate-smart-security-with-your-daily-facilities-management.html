@@ -1,0 +1,390 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+ <meta charset="utf-8">
+<title>How to Integrate Smart Security With Your Daily Facilities Management</title> 
+<link rel="shortcut icon" type="image/x-icon" href="/images/icons/favicon.ico">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="In the modern commercial landscape, the traditional boundaries between physical security and general building operations have dissolved. For property.">
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+ <link href="admin/contentbuilder/assets/minimalist-basic/content-bootstrap.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="admin/css/animate.css" rel="stylesheet">
+<link rel="stylesheet" href="admin/css/tweaks.css" type="text/css" />
+
+<!-- Local business schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SecurityService",
+  "name": "KGFM Ltd",
+  "url": "https://kgfm.co.uk",
+  "logo": "https://kgfm.co.uk/images/new-logo.png",
+  "image": "https://kgfm.co.uk/images/new-logo.png",
+  "description": "KGFM Ltd is a London-based facilities management and security services company, providing manned guarding, CCTV monitoring, compliance services and SIA training courses nationwide.",
+  "telephone": "+442034321635",
+  "email": "info@kgfm.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 Tottenham Court Road",
+    "addressLocality": "London",
+    "postalCode": "W1T 2EW",
+    "addressCountry": "GB"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.5204,
+    "longitude": -0.1347
+  },
+"areaServed": [
+    {"@type": "City", "name": "London"},
+    {"@type": "Country", "name": "United Kingdom"}
+  ],
+  "priceRange": "££",
+  "sameAs": []
+}
+</script>
+
+</head>
+<body>
+
+<top> 
+<!-- header and navbar -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .dropdown-menu {
+            background-color: #172A60;
+            opacity: 0.8;
+     /*       border: 1px solid #dee2e6;
+            border-radius: 0.375rem; 
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15); */
+            padding: 0.5rem 0;
+            margin-top: 0;
+            min-width: 10rem;
+        }
+
+        .dropdown-item, .dropdown-item:visited {
+            color: #ffffff;
+            padding: 0.375rem 1.5rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+        .dropdown-item:hover,
+        .dropdown-item:focus {
+            background-color: #e9ecef;
+            color:  #16181b; /* #F2F2F2;   */
+            text-decoration: none;
+        }
+
+        .dropdown-item:active {
+            background-color: #e9ecef;
+            color: #16181b;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link:focus {
+            color: #dee2e6 !important;
+        }
+
+        .navbar-nav .nav-link:visited {
+            color: #ffffff !important;
+        }
+
+        @keyframes fadeInDropdown {
+            from { opacity: 0; transform: translateY(-0.5rem); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .navbar-nav .dropdown:hover .dropdown-menu {
+                display: block;
+                animation: fadeInDropdown 0.2s ease-in;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse.show {
+                background-color: #172A60;   /*  rgba(23, 107, 54, 0.65); */
+                opacity: 0.8;
+                padding: 1rem;
+                border-radius: 0;
+                margin-top: 0.5rem;
+                margin-right: 7rem;
+                margin-left: -1.5rem;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav .nav-link {
+                font-weight: 700;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid fixed-top" style="background:#fff; padding:0;">
+   <!-- White top strip -->
+<div class="container my-0 py-0">
+	<div class="row align-items-center" style="margin:0; padding:0;">  <!--10px 15px;"> -->
+	    <div class="col-auto">
+	        <a href="index.php">
+	            <img class="mt-2 mb-2" src="https://kgfm.co.uk/images/new-logo.png" alt="KGFM Ltd" style="width:90px; height:90px;">
+	        </a>
+	    </div>
+	    <div class="col">
+	        <div style="margin:0; color:#172A60; font-weight:700; font-size:1.6rem;">KGFM Ltd</div>
+	    </div>
+	    <div class="col-auto text-right">
+	        <h2 style="margin:0; color:#3077b4;">Call Us: <b>0203 432 1635</b></h2>
+	    </div>
+	</div>
+</div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-0" id="homenav" style="background:#172A60; height:65px;">
+        <div class="container-fluid px-5">
+            <button class="navbar-toggler" type="button" 
+                    data-toggle="collapse" 
+                    data-target="#navbarNavDropdown" 
+                    aria-controls="navbarNavDropdown" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ml-auto mt-2">
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link text-uppercase">HOME&nbsp;</a>
+                    </li>
+
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown1" data-toggle="dropdown">About Us&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown1"><li><a class="dropdown-item" href="recruitment">Recruitment</a></li><li><a class="dropdown-item" href="">Control Room</a></li><li><a class="dropdown-item" href="martyns-law">Martyn's Law </a></li><li><a class="dropdown-item" href="construction-site-news">Construction Site News</a></li><li><a class="dropdown-item" href="navigating-sia-acs">Navigating SIA ACS</a></li><li><a class="dropdown-item" href="retail-security">Retail Security</a></li><li><a class="dropdown-item" href="security-guards-london">Security Guards London</a></li><li><a class="dropdown-item" href="construction-security-comparison"> Construction Security Comparison</a></li><li><a class="dropdown-item" href="modern-slavery-statement">Modern Slavery Statement</a></li><li><a class="dropdown-item" href="policy-documents">Policy Documents</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-uppercase" href="" id="navbarDropdown3" data-toggle="dropdown">Services&nbsp;</a><ul class="dropdown-menu" aria-labelledby="navbarDropdown3"><li><a class="dropdown-item" href="close-protection">Close Protection</a></li><li><a class="dropdown-item" href="store-detectives">Store Detectives</a></li><li><a class="dropdown-item" href="workforce-management">Workforce Management</a></li><li><a class="dropdown-item" href="retail-security-guards">Retail Security Guards</a></li><li><a class="dropdown-item" href="corporate-security">Corporate Security</a></li><li><a class="dropdown-item" href="cctv-monitoring">CCTV Monitoring</a></li><li><a class="dropdown-item" href="door-supervisors">Door Supervisors</a></li><li><a class="dropdown-item" href="concierge">Concierge</a></li><li><a class="dropdown-item" href="mobile-patrol-service">Mobile Patrol Service</a></li><li><a class="dropdown-item" href="event-security">Event Security</a></li><li><a class="dropdown-item" href="static-guards">Static Guards</a></li><li><a class="dropdown-item" href="guard-dogs-service">Guard Dogs Service</a></li><li><a class="dropdown-item" href="keyholding-service">Keyholding Service</a></li><li><a class="dropdown-item" href="support-services">Support Services</a></li></ul></li>                    <li class="nav-item">
+                        <a href="https://siasecuritytraining.uk" class="nav-link text-uppercase">COURSES&nbsp;</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact" class="nav-link text-uppercase">CONTACT US&nbsp;</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Mobile tap handler - only on touch/non-hover devices
+if (window.matchMedia('(hover: none)').matches) {
+    document.querySelectorAll('.navbar-nav .dropdown > a').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var menu = this.nextElementSibling;
+            if (!menu.classList.contains('show')) {
+                e.preventDefault();
+                document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                    m.classList.remove('show');
+                });
+                menu.classList.add('show');
+            }
+        });
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
+                m.classList.remove('show');
+            });
+        }
+    });
+}
+</script>
+</body>
+</html></top> 
+
+<!-- page selector -->
+<style>
+body{overflow-x:hidden;}
+#sidebar a{white-space:normal !important;font-size:13px;line-height:1.35;}
+.edit img{max-width:100%;height:auto;}
+.edit table{width:100%;}
+.edit h2,.edit h3{margin-top:1.8rem;}
+.hero-banner{width:100%;max-height:520px;object-fit:cover;display:block;margin-top:100px;}
+.card-grid a{display:block;padding:18px 0;border-bottom:1px solid #e6e6e6;color:#172a60;text-decoration:none;}
+.card-grid a:hover{color:#3077b4;}
+.card-grid h3{margin:0 0 6px;font-size:19px;}
+.card-grid p{margin:0;color:#555;font-size:14px;line-height:1.5;}
+</style><img class="hero-banner" src="https://cdn.marblism.com/Xjm8JesF_Wg.webp" alt="How to Integrate Smart Security With Your Daily Facilities Management"><div class="container mt-5"><div class="row"><div class="col-md-12"><h1 class="center">How to Integrate Smart Security With Your Daily Facilities Management</h1><p class="center" style="color:#888;font-size:13px;">2026-03-09</p></div></div>
+<div class="row"><div class="col-md-9" style="padding-right:0;"><div class="row clearfix"><div class="col-md-12"><div class="edit">
+<p>In the modern commercial landscape, the traditional boundaries between physical security and general building operations have dissolved. For property managers and high-level decision-makers, the challenge is no longer just about keeping doors locked; it is about creating a cohesive ecosystem where <strong>facilities management</strong> and smart security technologies work in tandem to drive operational efficiency and ensure the safety of all occupants.</p>
+<p>At KGFM Ltd, we recognise that the Premier Choice for property protection is a unified approach. Integrating smart security into your daily facilities management routine is not merely a technical upgrade: it is a strategic necessity that mitigates risk, reduces overheads, and future-proofs your assets against evolving threats.</p>
+<h2 id="the-evolution-of-integrated-facilities-management">THE EVOLUTION OF INTEGRATED FACILITIES MANAGEMENT</h2>
+<p>Facilities management has transitioned from a reactive maintenance role to a proactive, data-driven discipline. Central to this evolution is the integration of “Smart” technologies. When security systems like CCTV, access control, and intruder alarms are siloed from the rest of the building’s management functions, gaps in oversight inevitably appear.</p>
+<p>By unifying these systems into a single operational platform, facility managers gain a holistic view of their property. This centralized approach allows for real-time monitoring and coordinated decision-making across multiple sites, ensuring that no incident goes unnoticed and every response is measured and effective.</p>
+<figure>
+<img src="https://cdn.marblism.com/o-q5BIRJ-9S.webp" alt="Facility manager using a tablet to monitor real-time data for integrated facilities management in a modern office." />
+<figcaption aria-hidden="true">Facility manager using a tablet to monitor real-time data for integrated facilities management in a modern office.</figcaption>
+</figure>
+<h2 id="core-components-of-smart-security-integration">CORE COMPONENTS OF SMART SECURITY INTEGRATION</h2>
+<p>To achieve a truly integrated environment, several key technologies must be synthesised into your daily <strong>facilities management</strong> workflows.</p>
+<h3 id="centralized-operational-platforms-the-foundation-of-modern-security-is-a-unified-software-interface.-rather-than-toggling-between-different-applications-for-lighting-hvac-and-security-a-device-agnostic-platform-brings-these-together.-this-allows-for-real-time-risk-assessment-instant-data-feeds-from-all-sectors-of-the-building.-automated-incident-reporting-removing-the-margin-for-human-error-in-logging-security-breaches.-audit-readiness-ensuring-all-systems-are-compliant-with-sia-standards-and-ready-for-inspection.">1. CENTRALIZED OPERATIONAL PLATFORMS The foundation of modern security is a unified software interface. Rather than toggling between different applications for lighting, HVAC, and security, a device-agnostic platform brings these together. This allows for: * <strong>Real-time Risk Assessment</strong>: Instant data feeds from all sectors of the building. * <strong>Automated Incident Reporting</strong>: Removing the margin for human error in logging security breaches. * <strong>Audit Readiness</strong>: Ensuring all systems are compliant with <strong>SIA Standards</strong> and ready for inspection.</h3>
+<h3 id="intelligent-access-control-gone-are-the-days-of-simple-metal-keys.-smart-access-control-integrates-biometric-verification-mobile-based-authentication-and-encrypted-keycards.-when-integrated-with-your-broader-fm-strategy-these-systems-do-more-than-grant-entry-occupancy-tracking-helping-fm-teams-manage-energy-usage-based-on-real-time-room-occupancy.-automated-workflows-if-a-door-is-forced-open-the-system-can-automatically-trigger-nearby-cameras-to-focus-on-the-area-and-alert-the-manned-guarding-team-immediately.-visitor-management-streamlining-the-arrival-of-guests-while-maintaining-a-strict-security-perimeter.">2. INTELLIGENT ACCESS CONTROL Gone are the days of simple metal keys. Smart access control integrates biometric verification, mobile-based authentication, and encrypted keycards. When integrated with your broader FM strategy, these systems do more than grant entry: * <strong>Occupancy Tracking</strong>: Helping FM teams manage energy usage based on real-time room occupancy. * <strong>Automated Workflows</strong>: If a door is forced open, the system can automatically trigger nearby cameras to focus on the area and alert the manned guarding team immediately. * <strong>Visitor Management</strong>: Streamlining the arrival of guests while maintaining a strict security perimeter.</h3>
+<h3 id="ai-powered-surveillance-and-analytics-high-definition-cameras-are-now-sensory-inputs-for-an-ai-brain.-video-analytics-make-footage-searchable-and-actionable.-for-a-facility-manager-this-means-the-system-can-automatically-detect-unauthorized-movement-or-suspicious-packages-without-a-human-operator-needing-to-watch-every-screen-247.-this-technology-supports-both-immediate-incident-response-and-post-event-forensic-analysis.">3. AI-POWERED SURVEILLANCE AND ANALYTICS High-definition cameras are now sensory inputs for an AI brain. Video analytics make footage searchable and actionable. For a facility manager, this means the system can automatically detect unauthorized movement or suspicious packages without a human operator needing to watch every screen 24/7. This technology supports both immediate incident response and post-event forensic analysis.</h3>
+<figure>
+<img src="https://cdn.marblism.com/nJo-al8uwtu.webp" alt="Discreet 360-degree smart security camera providing AI-powered surveillance in a modern commercial building." />
+<figcaption aria-hidden="true">Discreet 360-degree smart security camera providing AI-powered surveillance in a modern commercial building.</figcaption>
+</figure>
+<h2 id="synergy-between-security-and-building-systems">SYNERGY BETWEEN SECURITY AND BUILDING SYSTEMS</h2>
+<p>The true power of smart integration lies in the communication between disparate systems. At KGFM, we advocate for a “Total Solution” where security is deeply connected to every building function.</p>
+<h3 id="fire-and-intrusion-detection-when-fire-detection-systems-are-linked-to-security-platforms-emergency-protocols-become-more-effective.-in-the-event-of-a-fire-alarm-smart-access-systems-can-automatically-unlock-fire-exits-while-cameras-pivot-to-identify-the-source-of-the-heat-or-smoke.-this-coordinated-response-saves-lives-and-protects-property.">FIRE AND INTRUSION DETECTION When fire detection systems are linked to security platforms, emergency protocols become more effective. In the event of a fire alarm, smart access systems can automatically unlock fire exits while cameras pivot to identify the source of the heat or smoke. This coordinated response saves lives and protects property.</h3>
+<h3 id="iot-networks-and-sensors-the-internet-of-things-iot-enables-a-mesh-of-sensors-throughout-a-facility.-these-sensors-can-detect-everything-from-water-leaks-to-broken-glass.-by-feeding-this-data-into-the-facilities-management-dashboard-maintenance-teams-can-be-dispatched-at-the-same-time-security-personnel-are-alerted-to-a-potential-breach.">IOT NETWORKS AND SENSORS The Internet of Things (IoT) enables a mesh of sensors throughout a facility. These sensors can detect everything from water leaks to broken glass. By feeding this data into the <strong>facilities management</strong> dashboard, maintenance teams can be dispatched at the same time security personnel are alerted to a potential breach.</h3>
+<h2 id="martyns-law-and-compliance">MARTYN’S LAW AND COMPLIANCE</h2>
+<p>For UK-based property managers, the upcoming “Martyn’s Law” (the Terrorism Protection of Premises Bill) places a significant legal requirement on those responsible for publicly accessible locations. Integrating smart security is a critical step in meeting these requirements.</p>
+<p>A professionally managed system ensures that your venue has the “Protect Duty” measures in place, including documented risk assessments and robust emergency plans. KGFM Ltd provides expert guidance on ensuring your facility is fully compliant with these evolving regulations. Learn more about how this affects your business at <a href="https://www.kgfm.co.uk/martyns-law">kgfm.co.uk/martyns-law</a>.</p>
+<figure>
+<img src="https://cdn.marblism.com/chTOxdbXkev.webp" alt="A professionally trained security officer providing manned guarding services at a busy London public plaza." />
+<figcaption aria-hidden="true">A professionally trained security officer providing manned guarding services at a busy London public plaza.</figcaption>
+</figure>
+<h2 id="the-kgfm-difference-combining-technology-with-manned-guarding">THE KGFM DIFFERENCE: COMBINING TECHNOLOGY WITH MANNED GUARDING</h2>
+<p>While technology provides the data, human expertise provides the judgement. KGFM Ltd prides itself on delivering <strong>professionally trained</strong> security personnel who are adept at using these smart systems.</p>
+<p>Our approach to <strong>facilities management</strong> includes: * <strong>Tailor-made Solutions</strong>: We do not believe in one-size-fits-all. Every site is surveyed to ensure the technology matches the physical landscape. * <strong>Personal Supervision</strong>: Our management team maintains direct oversight of all contracts, ensuring that the integration of tech and personnel is seamless. * <strong>SIA Approved Standards</strong>: We operate to the highest industry benchmarks, providing peace of mind that your security is in expert hands.</p>
+<p>“The safety of our clients’ assets is our primary concern. By leveraging the latest in smart security technology alongside our elite manned guarding teams, we provide a level of protection that is second to none.” : <em>KGFM Management Team</em></p>
+<h2 id="strategies-for-implementation">STRATEGIES FOR IMPLEMENTATION</h2>
+<p>Transitioning to an integrated smart security model should be handled in phases to ensure business continuity.</p>
+<ol type="1">
+<li><strong>System Audit</strong>: Evaluate your current legacy hardware. Many modern platforms are “device-agnostic,” meaning they can incorporate older cameras or sensors into a new centralized system.</li>
+<li><strong>Connectivity Check</strong>: Ensure your building’s network infrastructure can handle the data load of HD video streaming and IoT sensor traffic.</li>
+<li><strong>Staff Training</strong>: Ensure your FM team and security staff are fully trained on the new interface. A tool is only as good as the person operating it.</li>
+<li><strong>Scalability Planning</strong>: Choose solutions that can grow with your business. Whether you add more floors or more sites, your <strong>facilities management</strong> software should scale effortlessly.</li>
+</ol>
+<figure>
+<img src="https://cdn.marblism.com/e3U-0GbzJLq.webp" alt="Secure corporate headquarters illustrating the high ROI of integrated facilities management and smart security." />
+<figcaption aria-hidden="true">Secure corporate headquarters illustrating the high ROI of integrated facilities management and smart security.</figcaption>
+</figure>
+<h2 id="the-roi-of-integrated-facilities-management">THE ROI OF INTEGRATED FACILITIES MANAGEMENT</h2>
+<p>Investing in smart security integration provides a clear Return on Investment (ROI) through: * <strong>Reduced Man-Hours</strong>: Automation of routine checks allows security staff to focus on high-value tasks. * <strong>Lower Insurance Premiums</strong>: Demonstrating robust, integrated security measures can often lead to reduced premiums. * <strong>Asset Protection</strong>: Rapid detection and response significantly reduce the cost of damage from theft, vandalism, or environmental factors like fire and leaks.</p>
+<h2 id="contact-kgfm-ltd-today">CONTACT KGFM LTD TODAY</h2>
+<p>KGFM Ltd is a premier provider of integrated security and <strong>facilities management</strong> services across the United Kingdom. Our commitment to excellence and our use of cutting-edge technology ensure that your property is managed to the highest possible standard.</p>
+<p><strong>FOR NATIONWIDE SECURITY AND FACILITIES MANAGEMENT SOLUTIONS, CONTACT US DIRECTLY:</strong></p>
+<p><strong>KGFM LTD</strong> <strong>60 TOTTENHAM COURT ROAD</strong> <strong>FITZROVIA</strong> <strong>LONDON W1T 2EW</strong></p>
+<p><strong>VISIT: <a href="https://www.kgfm.co.uk">WWW.KGFM.CO.UK</a></strong> <strong>EMAIL: <a href="mailto:admin@kgfm.co.uk">ADMIN@KGFM.CO.UK</a></strong></p>
+<p>Whether you are looking to upgrade your current systems or require a full-service management contract, our team is ready to deliver a superb, tailor-made solution for your business. Security is not just a service; it is the foundation of a well-managed facility. Trust the experts at KGFM Ltd to protect your future.</p>
+</div></div></div></div>
+<div class="col-md-3" id="sidebar"><div class="list-group" style="padding-left:50px;"><p class="mt-0 mb-0" style="color:#172a60;font-weight:bold;padding:.5rem 1rem;border-bottom:1px solid #ccc;">More Articles</p><a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-planning-tools.html">The SIA&#x27;s Martyn&#x27;s Law Planning Tools Are Here: What Your Ve</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-licence-changes-2027.html">SIA Licence Changes 2027: What the New First Aid and English</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="monitored-cctv-vs-recording-camera.html">Why Monitored CCTV Beats a Recording Camera Alone: A Guide f</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="retail-security-guards-new-law.html">Retail Security Guards: How to Protect Your Staff and Store </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="dark-nights-mobile-patrols-guard-dogs.html">Dark Nights, Empty Sites: Why Mobile Security Patrols and Gu</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="door-supervisors-vs-security-guards.html">Door Supervisors vs SIA Security Guards: Who Belongs on Your</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="security-company-ai-software.html">The Control Room Behind the Guards: AI Software That Runs a </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="security-for-building-sites.html">Security for Building Sites: 10 Ways to Protect Your Project</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="why-hybrid-security-is-the-new-gold-standard-for-retail-manned-guardin.html">Why Hybrid Security Is the New Gold Standard for Retail: Man</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-venue-compliance-2027.html">Martyn&#x27;s Law Matters: Why Your Venue Can&#x27;t Afford to Wait Un</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="7-mistakes-youre-making-with-construction-site-security-and-how-to-fix.html">7 Mistakes You’re Making with Construction Site Security (an</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="after-dark-on-an-industrial-site-a-field-story-from-kgfm-s-sia-trained.html">After Dark on an Industrial Site: A Field Story from KGFM&#x27;s </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-deadline-action-plan.html">12 Months to Go: Your Martyn&#x27;s Law Deadline Action Plan</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-inspection-secrets-revealed-what-experts-don-t-want-you-to-know-ab.html">SIA Inspection Secrets Revealed: What Experts Don&#x27;t Want You</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="manned-guarding-vs-cctv-which-is-better-for-your-enhanced-tier-venue.html">Manned Guarding Vs CCTV: Which Is Better For Your Enhanced T</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="your-quick-start-guide-to-counting-capacity-do-this-first-for-martyns.html">Your Quick-Start Guide to Counting Capacity: Do This First f</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="how-to-create-your-standard-tier-public-protection-procedures-in-5-min.html">How to Create Your Standard Tier Public Protection Procedure</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="10-reasons-your-construction-site-security-isn-t-working-and-how-to-fi.html">10 Reasons Your Construction Site Security Isn&#x27;t Working (An</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-2027-why-waiting-and-seeing-is-a-risky-business-move.html">Martyn’s Law 2027: Why &quot;Waiting and Seeing&quot; Is a Risky Busin</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="is-your-construction-site-actually-secure-or-just-guarded.html">Is Your Construction Site Actually Secure, or Just &quot;Guarded&quot;</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-acs-secrets-what-most-security-companies-won-t-tell-you-about-thei.html">SIA ACS Secrets: What Most Security Companies Won&#x27;t Tell You</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="the-shoplifting-epidemic-why-cheap-security-is-costing-your-retail-sto.html">The Shoplifting Epidemic: Why Cheap Security Is Costing Your</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="the-kgfm-way-why-having-our-own-training-centre-changes-everything-for.html">The KGFM Way: Why Having Our Own Training Centre Changes Eve</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="martyns-law-standard-tier-the-minimalist-guide-to-staying-compliant-wi.html">Martyn’s Law Standard Tier: The Minimalist Guide to Staying </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="kgfm-newsletter-are-you-ready-for-martyns-law.html">KGFM Newsletter: Are You Ready for Martyn’s Law?</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="your-quick-start-guide-to-martyns-law-do-this-first.html">Your Quick-Start Guide to Martyn’s Law: Do This First</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="planning-an-event-for-800-people-here-are-7-things-you-should-know-abo.html">Planning an Event for 800+ People? Here Are 7 Things You Sho</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="sia-acs-secrets-revealed-what-experts-dont-want-you-to-know-about-gain-2.html">SIA ACS Secrets Revealed: What Experts Don’t Want You to Kno</a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="guard-dogs-vs-mobile-patrols-which-is-best-for-your-remote-constructio.html">Guard Dogs Vs Mobile Patrols: Which Is Best for Your Remote </a>
+<a class="list-group-item" style="border-right:0;border-left:0;text-align:right;" href="how-to-avoid-the-biggest-martyns-law-pitfalls-and-stay-sia-compliant.html">How to Avoid the Biggest Martyn’s Law Pitfalls (and Stay SIA</a></div></div></div></div>
+<!-- Bottom spacer -->
+<div class="container" style="height:100px;"></div>
+<!-- Footer bar -->
+	<!-- Footer bar -->
+	<div class="container-fluid text-center" style="margin-bottom:-50px;  background-color:#172A60;">
+		<div class="container" id="footlinks">
+			<div class="row" style="min-height: 200px; margin-top:20px; height:auto; padding-bottom:50px; color:#fff;  ">
+			<div class="col-md-4 text-left" style="padding-left:15px;">
+						<h3 style="color:#fff; margin-top:50px; margin-bottom:0; line-height:normal;">KGFM Ltd</h3>
+						<p class="text-left" style="line-height:normal;">Company number (UK) 16127887<br>
+								60 Tottenham Court Road,<br>
+								London W1T 2EW<br>
+								Tel: 0203 432 1635 </p>
+								<p>Email: <a style="color:#fff;" href="mailto:info@kgfm.co.uk">info@kgfm.co.uk</a></p>
+						<br />	
+				<p class="small" style="line-height:normal;">Website designed and built by <a href="https://interfacewebsites.uk" target="_blank" style="color:#fff;">Interface Websites</a><br>
+				Content &copy; KGFM Ltd</p> 
+			</div>
+			<div class="col-md-4">
+				<img src="https://kgfm.co.uk/images/new-logo-white.png" alt="KGFM Ltd logo" style="width:320px; height:auto;" />
+			</div>
+			<div class="col-md-4" style="padding-top:50px;">
+				<ul class="text-left" style="margin-left: 25%;">
+					<li><a href="recruitment" target="_self" style="color:#fff;">About Us</a></li>
+				<!--	<li><a href="index.php?id=117&parent=1" target="_self" style="color:#fff;">Accreditations</a></li>-->
+					<li><a href="https://siasecuritytraining.uk" target="_self" style="color:#fff;">Courses</a></li>
+					<li><a href="close-protection" target="_self" style="color:#fff;">Services</a></li>
+					<li><a href="contact" target="_self" style="color:#fff;">Contact</a></li>
+				</ul>
+			</div>
+			</div>  <!-- / row -->
+		</div> <!-- / container -->
+</
+
+<!-- smooth scrolls to any div with id="#bookmark" -->
+<script type="text/javascript">
+$(document).ready(function(){
+	$('a[href^="#bottom"]').on('click',function (e) {
+	    e.preventDefault();
+
+	    var target = this.hash;
+	    var $target = $(target);
+
+	    $('html, body').stop().animate({
+	        'scrollTop': $target.offset().top
+	    }, 1900, 'swing', function () {
+	        window.location.hash = target;
+	    });
+	});
+});
+</script>
+<!-- Bootstrap 4 Scripts -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+<!-- Pull-out menu Javascript
+<script src="admin/js/jquery-1.5-min.js" type="text/javascript"></script>
+<script src="admin/js/mega-pull-out-menu-1.0.js" type="text/javascript"></script>
+<script type="text/javascript" src="admin/js/mega-pull-out-menu-1.0.min.js"></script> 
+<script type="text/javascript">
+$(function() { 
+$('#quote_old').pullOut({
+  position: 'right',
+  top: '300px',
+  showOn: 'click',
+  slideSpeed: 'normal',
+  scrollWithContent: false,
+  button: 'images/sprites/quote3.png',
+  buttonSize: 64,
+  buttonTitle: 'Click to open/close',
+  color: 'blue'
+});
+});   
+</script> -->
+
+</body>
+</html>	 
