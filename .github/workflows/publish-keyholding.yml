@@ -1,0 +1,27 @@
+name: Publish keyholding post
+on: push
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/post.zip "https://cdn.marblism.com/rcO1CSQTuM2.zip"
+          echo "e4dd1af3aba3e6bdbb3577d342bf367d3890dd6d20b3670c0792062212dfa653  /tmp/post.zip" | sha256sum -c -
+          rm -rf /tmp/p && mkdir -p /tmp/p
+          unzip -q /tmp/post.zip -d /tmp/p
+          cp -f /tmp/p/keyholding-and-alarm-response-christmas.html .
+          cp -f /tmp/p/index.html index.html
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "KGFM Website"
+          git config user.email "info@kgfm.co.uk"
+          rm -f .github/workflows/*.yml
+          git add -A
+          git commit -m "Add keyholding and alarm response post"
+          git push origin HEAD:main
