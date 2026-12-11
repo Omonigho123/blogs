@@ -1,0 +1,27 @@
+name: Rename Control Room menu item to SaaS
+on: push
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename sub-menu label
+        run: |
+          set -euo pipefail
+          n=$(grep -rl 'services.kgfm.co.uk">Control Room</a>' --include='*.html' . | wc -l)
+          echo "pages before: $n"
+          grep -rl 'services.kgfm.co.uk">Control Room</a>' --include='*.html' . | while read -r f; do
+            sed -i 's|href="https://services.kgfm.co.uk">Control Room</a>|href="https://services.kgfm.co.uk">SaaS</a>|g' "$f"
+          done
+          echo "remaining Control Room in menu: $(grep -rl 'services.kgfm.co.uk">Control Room</a>' --include='*.html' . | wc -l)"
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "KGFM Website"
+          git config user.email "info@kgfm.co.uk"
+          rm -f .github/workflows/rename-saas.yml
+          git add -A
+          git commit -m "Rename Control Room sub-menu item to SaaS"
+          git push origin HEAD:main
