@@ -1,0 +1,27 @@
+name: Publish CloneAI post
+on: push
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/cloneai.zip "https://cdn.marblism.com/RTcNMgUAl0n.zip"
+          echo "b44e9e24e1c3f2125c0b26c3fe2d7be116dd56530cf4e42965c40fac21eb8057  /tmp/cloneai.zip" | sha256sum -c -
+          rm -rf /tmp/c && mkdir -p /tmp/c
+          unzip -q /tmp/cloneai.zip -d /tmp/c
+          cp -f /tmp/c/cloneai-ai-employee-guide.html .
+          cp -f /tmp/c/index.html index.html
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "KGFM Website"
+          git config user.email "info@kgfm.co.uk"
+          rm -f .github/workflows/*.yml
+          git add -A
+          git commit -m "Add CloneAI AI employee post"
+          git push origin HEAD:main
